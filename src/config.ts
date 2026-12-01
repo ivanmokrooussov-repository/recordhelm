@@ -18,7 +18,11 @@ export const contactUrl = "https://mokrooussov.gumroad.com";
  * official URL. Example:
  *   postmark: "https://example.com/your-tracking-link",
  */
-export const affiliateLinks: Record<string, string> = {};
+export const affiliateLinks: Record<string, string> = {
+  glockapps: "https://glockapps.com?fpr=ivan-808e11",
+  postmark: "https://www.postmarkapp.com?via=f3feb0",
+  uptimerobot: "https://uptimerobot.com/?red=record",
+};
 
 export const affiliateDisclosure =
   "Some links may be affiliate links: if you sign up, RecordHelm may earn a commission at no extra cost to you. It never changes the order or the facts shown.";
