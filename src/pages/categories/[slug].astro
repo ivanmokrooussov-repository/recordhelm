@@ -1,0 +1,19 @@
+---
+import Base from "../../layouts/Base.astro";
+import ToolTable from "../../components/ToolTable.astro";
+import { categories } from "../../lib/categories";
+import { guides } from "../../lib/guides";
+import { toolsInCategory } from "../../lib/tools";
+export function getStaticPaths() { return categories.map((c) => ({ params: { slug: c.slug }, props: { c } })); }
+const { c } = Astro.props;
+const list = toolsInCategory(c.name);
+const related = guides.filter((g) => g.categories?.includes(c.name));
+---
+<Base title={`${c.name}: ${list.length} tools compared | RecordHelm`} description={`${c.summary} ${list.length} tools, alphabetical, with free plan and pricing model from each vendor's page.`}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/categories/">Categories</a> / <span>{c.name}</span></nav>
+  <h1>{c.name}</h1>
+  <p class="lede">{c.summary}</p>
+  <ToolTable list={list} />
+  {related.length > 0 && <section class="block"><h2>Related guides</h2><ul class="links">{related.map((g) => <li><a href={`/guides/${g.slug}/`}>{g.h1}</a></li>)}</ul></section>}
+  <p class="small"><a href={`/directory/?category=${encodeURIComponent(c.name)}`}>Open this category in the filterable directory →</a></p>
+</Base>

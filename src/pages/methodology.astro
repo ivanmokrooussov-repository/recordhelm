@@ -1,0 +1,27 @@
+---
+import Base from "../layouts/Base.astro";
+import { FREE_MEANS } from "../lib/format";
+import { tools } from "../lib/tools";
+const unknown = (k: keyof (typeof tools)[number]) => tools.filter((t) => t[k] === "unknown").length;
+---
+<Base title="Methodology: how RecordHelm checks each tool | RecordHelm" description="How each row is checked against the vendor's own pages, what the values mean, and what we do not claim.">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Methodology</span></nav>
+  <h1>Methodology</h1>
+  <p class="lede">Every fact on this site comes from the vendor's own website, fetched on the date shown in the row. If the words were not on the page, the value is “Unknown”.</p>
+  <h2>How a row is checked</h2>
+  <ol>
+    <li>We fetch the tool's homepage, pricing page and partner or affiliate page, and save the text.</li>
+    <li>Each value we record (free plan, pricing model, open source, affiliate program) has a matching phrase that must appear in that saved text. If the phrase is missing, the value is changed to “Unknown” automatically.</li>
+    <li>The pages that supported each value are linked on the tool's page.</li>
+    <li>A few sites block automated requests; for those we read the same public page in a normal browser fetch and kept the quoted text.</li>
+  </ol>
+  <h2>What the values mean</h2>
+  <dl class="defs">{FREE_MEANS.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}
+    <dt>Pricing model</dt><dd>How the vendor charges (per user, by volume, pay as you go, per domain per year). We do not show exact prices; they change often and differ by currency.</dd>
+    <dt>Open source</dt><dd>“Open source” means the vendor page or repository says so. “Not stated” means the pages checked did not say; it is not a claim that the code is closed.</dd>
+  </dl>
+  <h2>What we do not do</h2>
+  <ul><li>We do not test deliverability, uptime or security ourselves. Nothing here is a lab result.</li><li>We do not rank by commission. Order is alphabetical.</li><li>We do not guess. In this build, {unknown("free_tier")} free-plan values and {unknown("open_source")} open-source values are “Unknown”.</li></ul>
+  <h2>How often</h2>
+  <p>We plan to re-check every row at least every three months, and sooner when a correction comes in.</p>
+</Base>

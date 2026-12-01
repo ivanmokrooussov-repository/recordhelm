@@ -1,0 +1,11 @@
+---
+import { siteName } from "../config";
+const links = [["/methodology/", "Methodology"], ["/affiliate-disclosure/", "Affiliate disclosure"], ["/privacy/", "Privacy"], ["/about/", "About"], ["/sitemap-index.xml", "Sitemap"]];
+---
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclosure"><strong>Disclosure.</strong> A link labelled “affiliate” is a paid link and we may earn a commission. It never changes the order (always alphabetical) or the facts. Unlabelled links go to the vendor's official site. <a href="/affiliate-disclosure/">Full disclosure</a>.</p>
+    <ul class="footer-nav">{links.map(([h, l]) => <li><a href={h}>{l}</a></li>)}</ul>
+    <p class="fine">{siteName} · Facts are copied from vendor pages and dated on every row. Nothing here is a lab test. No cookies, no analytics.</p>
+  </div>
+</footer>

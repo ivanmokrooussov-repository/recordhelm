@@ -1,0 +1,41 @@
+---
+import Base from "../../layouts/Base.astro";
+import Visit from "../../components/Visit.astro";
+import { categoryByName } from "../../lib/categories";
+import { AFF_LABEL, FREE_LABEL, OSS_LABEL, sourceLabel } from "../../lib/format";
+import { tools, toolsInCategory } from "../../lib/tools";
+import { anyAffiliate } from "../../lib/links";
+import { affiliateDisclosure } from "../../config";
+export function getStaticPaths() { return tools.map((t) => ({ params: { id: t.id }, props: { t } })); }
+const { t } = Astro.props;
+const c = categoryByName(t.category)!;
+const others = toolsInCategory(t.category).filter((x) => x.id !== t.id);
+const src = (k: string) => (t.field_sources?.[k] ?? []).slice(0, 2);
+const rows: [string, string, string[]][] = [
+  ["Free plan", FREE_LABEL[t.free_tier], src("free")],
+  ["Pricing model", t.pricing_model === "unknown" ? "Unknown" : t.pricing_model, src("model")],
+  ["Open source", OSS_LABEL[t.open_source] + (t.repo_url ? "" : ""), src("oss")],
+  ["Affiliate / referral program", AFF_LABEL[t.affiliate_program], src("aff")],
+];
+---
+<Base title={`${t.name}: ${t.category.toLowerCase()} — free plan, pricing model, sources | RecordHelm`} description={`${t.description} Checked ${t.date_verified} against ${new URL(t.official_url).host}.`}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href={`/categories/${c.slug}/`}>{c.name}</a> / <span>{t.name}</span></nav>
+  <div class="tool-head">
+    <span class="glyph big" aria-hidden="true">{c.icon}</span>
+    <div><h1>{t.name}</h1><p class="lede">{t.description}</p></div>
+  </div>
+  {anyAffiliate([t]) && <p class="aff-note">{affiliateDisclosure}</p>}
+  <p><Visit tool={t} /></p>
+  <table class="facts-table">
+    <caption>What the vendor's pages showed on {t.date_verified}</caption>
+    <tbody>
+      {rows.map(([k, v, s]) => <tr><th scope="row">{k}</th><td>{v}{s.length > 0 && <span class="src">Source: {s.map((u, i) => <>{i > 0 && ", "}<a href={u} rel="noopener nofollow" target="_blank">{sourceLabel(u)}</a></>)}</span>}</td></tr>)}
+      {t.repo_url && <tr><th scope="row">Code repository</th><td><a href={t.repo_url} rel="noopener" target="_blank">{sourceLabel(t.repo_url)}</a></td></tr>}
+      <tr><th scope="row">Last checked</th><td>{t.date_verified}</td></tr>
+    </tbody>
+  </table>
+  <p class="small">Values are copied from the vendor's own pages; prices and plans change, so confirm on the vendor's site before you buy. “Unknown” means the pages we checked did not say. <a href="/methodology/">How we check</a>.</p>
+  <h2>Pages checked</h2>
+  <ul class="links">{t.source_urls.map((u) => <li><a href={u} rel="noopener nofollow" target="_blank">{sourceLabel(u)}</a></li>)}</ul>
+  {others.length > 0 && <><h2>More in {c.name}</h2><ul class="chips">{others.map((o) => <li><a href={`/tools/${o.id}/`}>{o.name}</a></li>)}</ul></>}
+</Base>

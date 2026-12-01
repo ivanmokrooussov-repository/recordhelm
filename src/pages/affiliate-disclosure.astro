@@ -1,0 +1,17 @@
+---
+import Base from "../layouts/Base.astro";
+import { affiliateLinks } from "../config";
+import { toolById } from "../lib/tools";
+const active = Object.entries(affiliateLinks).filter(([, u]) => u.trim()).map(([id]) => toolById.get(id)?.name ?? id);
+---
+<Base title="Affiliate disclosure | RecordHelm" description="When a RecordHelm link is labelled affiliate, we may earn a commission. Order stays alphabetical and facts do not change.">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Affiliate disclosure</span></nav>
+  <h1>Affiliate disclosure</h1>
+  <p class="lede">Some visit links on RecordHelm may become affiliate links. If you use one and buy something, the vendor may pay us a commission. Those links are labelled <span class="aff">affiliate</span> and carry <code>rel="sponsored"</code>.</p>
+  <p>You should not pay more because of the link, unless the vendor's own offer says otherwise. We do not set any vendor's price.</p>
+  <p>Commission never changes the order (tables are alphabetical) or the facts. Tools with no affiliate program are listed the same way as tools with one.</p>
+  <p>The dataset records whether a vendor publishes an affiliate or referral program, because readers sometimes ask. That record is not a recommendation.</p>
+  {active.length === 0 ? <p><strong>In this build, no affiliate tracking link is active.</strong> Every visit link goes to the vendor's official site.</p> : <p>This build uses labelled affiliate links for: {active.join(", ")}.</p>}
+  <p>When a page contains an affiliate link, this disclosure is repeated above it. A short version is in the footer of every page.</p>
+  <p>This note aims to be clear and easy to see, in the spirit of Canada's Competition Act rules on misleading representations and the US FTC endorsement guides. It is not legal advice.</p>
+</Base>

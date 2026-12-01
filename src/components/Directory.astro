@@ -1,0 +1,65 @@
+---
+import Visit from "./Visit.astro";
+import { categories, categoryByName } from "../lib/categories";
+import { FREE_LABEL, OSS_LABEL } from "../lib/format";
+import { tools } from "../lib/tools";
+---
+<section class="directory" aria-labelledby="dir-h">
+  <h2 id="dir-h" class="sr">Filter the directory</h2>
+  <form class="filters" role="search" onsubmit="return false">
+    <label class="f-search"><span>Search</span><input id="q" type="search" placeholder="Try “DMARC”, “forwarding”, “API”…" autocomplete="off" /></label>
+    <label><span>Category</span>
+      <select id="cat"><option value="">All categories</option>{categories.map((c) => <option value={c.name}>{c.name}</option>)}</select>
+    </label>
+    <label><span>Cost</span>
+      <select id="free"><option value="">Any</option><option value="yes">Free plan</option><option value="trial_only">Trial only</option><option value="no">Paid</option><option value="unknown">Unknown</option></select>
+    </label>
+    <label class="f-check"><input id="oss" type="checkbox" /> <span>Open source only</span></label>
+  </form>
+  <p class="count" aria-live="polite"><span id="shown">{tools.length}</span> of {tools.length} tools · alphabetical</p>
+  <ul class="cards" id="cards">
+    {tools.map((t) => {
+      const c = categoryByName(t.category)!;
+      return (
+        <li class="card" data-cat={t.category} data-free={t.free_tier} data-oss={t.open_source}
+            data-text={`${t.name} ${t.category} ${t.description} ${t.pricing_model}`.toLowerCase()}>
+          <div class="card-top">
+            <span class="glyph" aria-hidden="true">{c.icon}</span>
+            <div><h3><a href={`/tools/${t.id}/`}>{t.name}</a></h3><a class="pill cat" href={`/categories/${c.slug}/`}>{t.category}</a></div>
+          </div>
+          <p>{t.description}</p>
+          <dl class="facts">
+            <div><dt>Free?</dt><dd><span class={`pill free-${t.free_tier}`}>{FREE_LABEL[t.free_tier]}</span></dd></div>
+            <div><dt>Open source</dt><dd>{OSS_LABEL[t.open_source]}</dd></div>
+            <div class="span"><dt>Pricing</dt><dd>{t.pricing_model === "unknown" ? "Unknown" : t.pricing_model}</dd></div>
+          </dl>
+          <div class="card-foot"><a href={`/tools/${t.id}/`}>Details &amp; sources</a><Visit tool={t} /></div>
+        </li>
+      );
+    })}
+  </ul>
+  <p id="none" class="none" hidden>No tools match those filters. <button type="button" id="reset">Clear filters</button></p>
+</section>
+<script is:inline>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const q = $("q"), cat = $("cat"), free = $("free"), oss = $("oss");
+  const cards = [...document.querySelectorAll("#cards .card")];
+  const params = new URLSearchParams(location.search);
+  if (params.get("category")) cat.value = params.get("category");
+  if (params.get("q")) q.value = params.get("q");
+  function apply() {
+    const term = q.value.trim().toLowerCase();
+    let n = 0;
+    for (const c of cards) {
+      const ok = (!term || c.dataset.text.includes(term)) && (!cat.value || c.dataset.cat === cat.value) &&
+        (!free.value || c.dataset.free === free.value) && (!oss.checked || c.dataset.oss === "yes");
+      c.hidden = !ok; if (ok) n++;
+    }
+    $("shown").textContent = n; $("none").hidden = n > 0;
+  }
+  [q, cat, free, oss].forEach((el) => el.addEventListener("input", apply));
+  $("reset").addEventListener("click", () => { q.value = ""; cat.value = ""; free.value = ""; oss.checked = false; apply(); });
+  apply();
+})();
+</script>
