@@ -1,0 +1,36 @@
+---
+import Base from "../../layouts/Base.astro";
+import ToolTable from "../../components/ToolTable.astro";
+import { guides, guideTools, guideBySlug } from "../../lib/guides";
+import { anyAffiliate } from "../../lib/links";
+import { affiliateDisclosure } from "../../config";
+export function getStaticPaths() { return guides.map((g) => ({ params: { slug: g.slug }, props: { g } })); }
+const { g } = Astro.props;
+const list = guideTools(g);
+const dates = [...new Set(list.map((t) => t.date_verified))].sort();
+---
+<Base title={g.title} description={g.description} jsonLd={{ "@context": "https://schema.org", "@type": "Article", headline: g.h1, description: g.description, dateModified: dates[dates.length - 1] }}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / <span>{g.h1}</span></nav>
+  <article class="guide">
+    <h1>{g.h1}</h1>
+    <p class="lede">{g.lede}</p>
+    <aside class="toc"><strong>On this page</strong><ol>{g.sections.map((s, i) => <li><a href={`#s${i}`}>{s.h}</a></li>)}<li><a href="#tools">{g.tableTitle}</a></li></ol></aside>
+    {g.sections.map((s, i) => (
+      <section id={`s${i}`}>
+        <h2>{s.h}</h2>
+        {s.p?.map((p) => <p>{p}</p>)}
+        {s.code && <pre class="record"><code>{s.code}</code></pre>}
+        {s.ul && <ul>{s.ul.map((x) => <li>{x}</li>)}</ul>}
+        {s.ol && <ol>{s.ol.map((x) => <li>{x}</li>)}</ol>}
+      </section>
+    ))}
+    <section id="tools">
+      <h2>{g.tableTitle}</h2>
+      {anyAffiliate(list) && <p class="aff-note">{affiliateDisclosure}</p>}
+      <p class="small">Alphabetical. Checked {dates.join(", ")} against each vendor's own pages. Open a tool for its sources.</p>
+      <ToolTable list={list} showCategory={(g.categories?.length ?? 0) !== 1 || (g.toolIds?.length ?? 0) > 0} />
+    </section>
+    <section class="block"><h2>Related guides</h2><ul class="links">{g.related.map((r) => <li><a href={`/guides/${r}/`}>{guideBySlug(r)!.h1}</a></li>)}</ul></section>
+    <p class="small">This guide is general information, not professional advice. Check your providers' own documentation for the exact records to add.</p>
+  </article>
+</Base>

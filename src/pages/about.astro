@@ -1,0 +1,17 @@
+---
+import Base from "../layouts/Base.astro";
+import { categories } from "../lib/categories";
+import { tools } from "../lib/tools";
+import { contactUrl, siteName } from "../config";
+const dates = [...new Set(tools.map((t) => t.date_verified))].sort();
+---
+<Base title="About | RecordHelm" description="RecordHelm is an independent directory of email and DNS tools. It is not run by the tools it lists.">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>About</span></nav>
+  <h1>About {siteName}</h1>
+  <p class="lede">{siteName} is an independent directory of email and DNS tools for small businesses, freelancers and side projects: the people who set up a domain once and then have to make email work.</p>
+  <p>It lists {tools.length} tools in {categories.length} categories. Each row records what the vendor's own pages showed when checked ({dates.join(", ")}), including when a fact could not be found.</p>
+  <p>Tables are alphabetical. No vendor pays to be listed or to move up. If affiliate links are added later, they will be labelled and will not change order or facts.</p>
+  <h2>Corrections</h2>
+  <p>If a fact is out of date, send a note with the vendor page that shows the current fact through <a href={contactUrl} rel="noopener" target="_blank">our publisher page</a>. We re-check the page before changing anything.</p>
+  <ul class="links"><li><a href="/methodology/">Methodology</a></li><li><a href="/affiliate-disclosure/">Affiliate disclosure</a></li><li><a href="/privacy/">Privacy</a></li></ul>
+</Base>

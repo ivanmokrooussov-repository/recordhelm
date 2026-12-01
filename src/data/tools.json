@@ -1,0 +1,1910 @@
+[
+ {
+  "id": "cloudflare-email-routing",
+  "name": "Cloudflare Email Routing",
+  "category": "Custom-domain email hosting",
+  "official_url": "https://developers.cloudflare.com/email-routing/",
+  "description": "Free forwarding from addresses on a Cloudflare-managed domain to an existing inbox.",
+  "free_tier": "yes",
+  "pricing_model": "Free",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://developers.cloudflare.com/email-routing/",
+   "https://developers.cloudflare.com/email-service/platform/pricing/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://developers.cloudflare.com/email-routing/",
+    "https://developers.cloudflare.com/email-service/platform/pricing/"
+   ]
+  }
+ },
+ {
+  "id": "fastmail",
+  "name": "Fastmail",
+  "category": "Custom-domain email hosting",
+  "official_url": "https://www.fastmail.com/",
+  "description": "Paid, ad-free email hosting with custom domains, calendars and contacts.",
+  "free_tier": "trial_only",
+  "pricing_model": "30-day free trial; monthly or yearly plans",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://www.fastmail.com/company/partners/",
+  "affiliate_terms": "Affiliate program with monthly payouts when a referral becomes a customer; commission rate not published on the page checked",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.fastmail.com/",
+   "https://www.fastmail.com/company/partners/",
+   "https://www.fastmail.com/pricing/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://www.fastmail.com/"
+   ],
+   "model": [
+    "https://www.fastmail.com/pricing/"
+   ],
+   "aff": [
+    "https://www.fastmail.com/company/partners/"
+   ]
+  }
+ },
+ {
+  "id": "forward-email",
+  "name": "Forward Email",
+  "category": "Custom-domain email hosting",
+  "official_url": "https://forwardemail.net/en",
+  "description": "Open-source, privacy-focused email forwarding and hosting for custom domains.",
+  "free_tier": "yes",
+  "pricing_model": "Free forwarding plan; paid monthly plans",
+  "open_source": "yes",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://forwardemail.net/en",
+   "https://forwardemail.net/en/pricing"
+  ],
+  "field_sources": {
+   "free": [
+    "https://forwardemail.net/en"
+   ],
+   "model": [
+    "https://forwardemail.net/en",
+    "https://forwardemail.net/en/pricing"
+   ],
+   "oss": [
+    "https://forwardemail.net/en",
+    "https://forwardemail.net/en/pricing"
+   ]
+  }
+ },
+ {
+  "id": "google-workspace",
+  "name": "Google Workspace",
+  "category": "Custom-domain email hosting",
+  "official_url": "https://workspace.google.com/",
+  "description": "Gmail on your own domain plus Google Drive, Meet and Docs, billed per user.",
+  "free_tier": "trial_only",
+  "pricing_model": "14-day free trial; per-user monthly plans",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://workspace.google.com/landing/partners/referral/",
+  "affiliate_terms": "Referral program: reward per new user, amount depends on the edition chosen (see Google's commission table); separate affiliate program with higher rates (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://workspace.google.com/",
+   "https://workspace.google.com/intl/en_ca/referral-program/",
+   "https://workspace.google.com/landing/partners/referral/",
+   "https://workspace.google.com/pricing",
+   "https://workspace.google.com/pricing.html",
+   "https://workspace.google.com/pricing/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://workspace.google.com/"
+   ],
+   "model": [
+    "https://workspace.google.com/pricing",
+    "https://workspace.google.com/pricing.html",
+    "https://workspace.google.com/pricing/"
+   ],
+   "aff": [
+    "https://workspace.google.com/intl/en_ca/referral-program/",
+    "https://workspace.google.com/landing/partners/referral/"
+   ]
+  }
+ },
+ {
+  "id": "improvmx",
+  "name": "ImprovMX",
+  "category": "Custom-domain email hosting",
+  "official_url": "https://improvmx.com/",
+  "description": "Email forwarding for custom domains: receive mail at you@yourdomain and forward it to an existing inbox.",
+  "free_tier": "yes",
+  "pricing_model": "Free plan (1 domain); monthly or yearly plans",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://improvmx.com/",
+   "https://improvmx.com/pricing/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://improvmx.com/pricing/"
+   ],
+   "model": [
+    "https://improvmx.com/pricing/"
+   ]
+  }
+ },
+ {
+  "id": "migadu",
+  "name": "Migadu",
+  "category": "Custom-domain email hosting",
+  "official_url": "https://migadu.com/",
+  "description": "Email hosting priced by usage rather than per mailbox, so many domains and addresses fit one plan.",
+  "free_tier": "trial_only",
+  "pricing_model": "Free trial; plans priced by sending/receiving volume",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://migadu.com/",
+   "https://migadu.com/pricing/",
+   "https://www.migadu.com/pricing/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://migadu.com/",
+    "https://migadu.com/pricing/",
+    "https://www.migadu.com/pricing/"
+   ],
+   "model": [
+    "https://migadu.com/pricing/",
+    "https://www.migadu.com/pricing/"
+   ]
+  }
+ },
+ {
+  "id": "purelymail",
+  "name": "Purelymail",
+  "category": "Custom-domain email hosting",
+  "official_url": "https://purelymail.com/",
+  "description": "Low-cost custom-domain email hosting that does not charge per user.",
+  "free_tier": "no",
+  "pricing_model": "Paid, usage-based (not per user)",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://purelymail.com/"
+  ],
+  "field_sources": {
+   "model": [
+    "https://purelymail.com/"
+   ]
+  }
+ },
+ {
+  "id": "zoho-mail",
+  "name": "Zoho Mail",
+  "category": "Custom-domain email hosting",
+  "official_url": "https://www.zoho.com/mail/",
+  "description": "Business email hosting for your own domain, with a forever-free plan for small teams.",
+  "free_tier": "yes",
+  "pricing_model": "Forever-free plan (up to 5 users); per-user monthly plans",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://www.zoho.com/affiliate.html",
+  "affiliate_terms": "15% commission on every qualified sale for the first 12 months; 90-day cookie (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.zoho.com/mail/",
+   "https://www.zoho.com/affiliate.html",
+   "https://www.zoho.com/mail/zohomail-pricing.html"
+  ],
+  "field_sources": {
+   "free": [
+    "https://www.zoho.com/mail/zohomail-pricing.html"
+   ],
+   "model": [
+    "https://www.zoho.com/mail/zohomail-pricing.html"
+   ],
+   "aff": [
+    "https://www.zoho.com/affiliate.html"
+   ],
+   "cookie": [
+    "https://www.zoho.com/affiliate.html"
+   ]
+  }
+ },
+ {
+  "id": "dnschecker",
+  "name": "DNSChecker.org",
+  "category": "DNS lookup & propagation",
+  "official_url": "https://dnschecker.org/",
+  "description": "Free web tool that checks DNS propagation from many locations, plus dozens of DNS and email lookups.",
+  "free_tier": "yes",
+  "pricing_model": "Free",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://dnschecker.org/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://dnschecker.org/"
+   ]
+  }
+ },
+ {
+  "id": "dnsviz",
+  "name": "DNSViz",
+  "category": "DNS lookup & propagation",
+  "official_url": "https://dnsviz.net/",
+  "description": "Free visual analyzer for DNSSEC chains and DNS configuration problems; the analysis tool is open source.",
+  "free_tier": "yes",
+  "pricing_model": "Free",
+  "open_source": "yes",
+  "repo_url": "https://github.com/dnsviz/dnsviz",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://dnsviz.net/",
+   "https://github.com/dnsviz/dnsviz"
+  ],
+  "field_sources": {
+   "free": [
+    "https://dnsviz.net/",
+    "https://github.com/dnsviz/dnsviz"
+   ],
+   "oss": [
+    "https://github.com/dnsviz/dnsviz"
+   ]
+  }
+ },
+ {
+  "id": "google-admin-dig",
+  "name": "Google Admin Toolbox Dig",
+  "category": "DNS lookup & propagation",
+  "official_url": "https://toolbox.googleapps.com/apps/dig/",
+  "description": "Google's browser-based dig tool for querying DNS records, part of the Google Admin Toolbox.",
+  "free_tier": "yes",
+  "pricing_model": "Free",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://toolbox.googleapps.com/apps/dig/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://toolbox.googleapps.com/apps/dig/"
+   ]
+  }
+ },
+ {
+  "id": "whatsmydns",
+  "name": "whatsmydns.net",
+  "category": "DNS lookup & propagation",
+  "official_url": "https://www.whatsmydns.net/",
+  "description": "Free propagation checker showing DNS records as seen by resolvers around the world.",
+  "free_tier": "yes",
+  "pricing_model": "Free",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.whatsmydns.net/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://www.whatsmydns.net/"
+   ]
+  }
+ },
+ {
+  "id": "zonemaster",
+  "name": "Zonemaster",
+  "category": "DNS lookup & propagation",
+  "official_url": "https://zonemaster.net/",
+  "description": "Free, open-source domain health check that tests delegation, name servers and DNSSEC from the root down.",
+  "free_tier": "yes",
+  "pricing_model": "Free",
+  "open_source": "yes",
+  "repo_url": "https://github.com/zonemaster/zonemaster",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://zonemaster.net/",
+   "https://github.com/zonemaster/zonemaster"
+  ],
+  "field_sources": {
+   "free": [
+    "https://zonemaster.net/"
+   ],
+   "oss": [
+    "https://github.com/zonemaster/zonemaster"
+   ]
+  }
+ },
+ {
+  "id": "glockapps",
+  "name": "GlockApps",
+  "category": "Deliverability testing",
+  "official_url": "https://glockapps.com/",
+  "description": "Inbox-placement and spam testing across major mailbox providers, with DMARC analytics and uptime add-ons.",
+  "free_tier": "yes",
+  "pricing_model": "Free plan; monthly or annual subscriptions",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://glockapps.com/affiliate-reseller-program/",
+  "affiliate_terms": "Up to 35% recurring commission per referred customer; 90-day cookie; payouts via PayPal or bank (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://glockapps.com/",
+   "https://glockapps.com/affiliate-reseller-program/",
+   "https://glockapps.com/pricing/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://glockapps.com/",
+    "https://glockapps.com/pricing/"
+   ],
+   "model": [
+    "https://glockapps.com/pricing/"
+   ],
+   "aff": [
+    "https://glockapps.com/affiliate-reseller-program/"
+   ],
+   "cookie": [
+    "https://glockapps.com/affiliate-reseller-program/"
+   ]
+  }
+ },
+ {
+  "id": "mail-tester",
+  "name": "Mail-Tester",
+  "category": "Deliverability testing",
+  "official_url": "https://www.mail-tester.com/",
+  "description": "Send a message to a one-time address and get a spam-score report covering authentication, content and blocklists.",
+  "free_tier": "yes",
+  "pricing_model": "Free tests; paid test packs and monthly test subscriptions",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.mail-tester.com/",
+   "https://www.mail-tester.com/manager/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://www.mail-tester.com/"
+   ],
+   "model": [
+    "https://www.mail-tester.com/manager/"
+   ]
+  }
+ },
+ {
+  "id": "mailtrap",
+  "name": "Mailtrap",
+  "category": "Deliverability testing",
+  "official_url": "https://mailtrap.io/",
+  "description": "Email sandbox for testing messages before they reach real inboxes, plus a sending API/SMTP and email marketing.",
+  "free_tier": "yes",
+  "pricing_model": "Free plan per product; usage-based monthly or yearly plans",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://mailtrap.io/affiliate-program/",
+  "affiliate_terms": "25% recurring commission from each sale; payout once balance reaches $100 (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://mailtrap.io/",
+   "https://mailtrap.io/affiliate-program/",
+   "https://mailtrap.io/partner-program-for-agencies/",
+   "https://mailtrap.io/pricing",
+   "https://mailtrap.io/pricing/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://mailtrap.io/pricing",
+    "https://mailtrap.io/pricing/"
+   ],
+   "model": [
+    "https://mailtrap.io/pricing",
+    "https://mailtrap.io/pricing/"
+   ],
+   "aff": [
+    "https://mailtrap.io/affiliate-program/",
+    "https://mailtrap.io/partner-program-for-agencies/"
+   ],
+   "pay": [
+    "https://mailtrap.io/affiliate-program/"
+   ]
+  }
+ },
+ {
+  "id": "cloudflare-registrar",
+  "name": "Cloudflare Registrar",
+  "category": "Domain registrars",
+  "official_url": "https://www.cloudflare.com/products/registrar/",
+  "description": "Domain registration that Cloudflare states is sold at cost, with no markup.",
+  "free_tier": "no",
+  "pricing_model": "Per-domain yearly fees at cost",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.cloudflare.com/products/registrar/"
+  ],
+  "field_sources": {
+   "model": [
+    "https://www.cloudflare.com/products/registrar/"
+   ]
+  }
+ },
+ {
+  "id": "dynadot",
+  "name": "Dynadot",
+  "category": "Domain registrars",
+  "official_url": "https://www.dynadot.com/",
+  "description": "Registrar with domain auctions and expired-domain tools.",
+  "free_tier": "no",
+  "pricing_model": "Per-domain yearly fees",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://www.dynadot.com/affiliate",
+  "affiliate_terms": "In-house Ambassador program: 30% on domain registrations and transfers (25% via CJ), 15% on expired-domain auctions (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.dynadot.com/",
+   "https://www.dynadot.com/affiliate",
+   "https://www.dynadot.com/domain/prices"
+  ],
+  "field_sources": {
+   "model": [
+    "https://www.dynadot.com/",
+    "https://www.dynadot.com/affiliate",
+    "https://www.dynadot.com/domain/prices"
+   ],
+   "aff": [
+    "https://www.dynadot.com/affiliate"
+   ]
+  }
+ },
+ {
+  "id": "hover",
+  "name": "Hover",
+  "category": "Domain registrars",
+  "official_url": "https://www.hover.com/",
+  "description": "Registrar focused on simple domain management, with add-on email hosting.",
+  "free_tier": "no",
+  "pricing_model": "Per-domain yearly fees",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://www.hover.com/affiliates",
+  "affiliate_terms": "20% commission per sale; managed through Impact; no minimum sales requirement (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.hover.com/",
+   "https://www.hover.com/affiliates",
+   "https://www.hover.com/domain-pricing"
+  ],
+  "field_sources": {
+   "model": [
+    "https://www.hover.com/",
+    "https://www.hover.com/affiliates",
+    "https://www.hover.com/domain-pricing"
+   ],
+   "aff": [
+    "https://www.hover.com/affiliates"
+   ]
+  }
+ },
+ {
+  "id": "namecheap",
+  "name": "Namecheap",
+  "category": "Domain registrars",
+  "official_url": "https://www.namecheap.com/",
+  "description": "Large registrar offering domains, free domain privacy, DNS, hosting and SSL.",
+  "free_tier": "no",
+  "pricing_model": "Per-domain yearly fees",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://www.namecheap.com/affiliates/",
+  "affiliate_terms": "Commission on a new customer's first purchase; runs on Impact ($10 minimum withdrawal) and CJ; rate not published on the page checked (per vendor page)",
+  "url_status": "ok_browser_fetch",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.namecheap.com/",
+   "https://www.namecheap.com/affiliates/",
+   "https://www.namecheap.com/domains/"
+  ],
+  "field_sources": {
+   "model": [
+    "https://www.namecheap.com/domains/"
+   ],
+   "aff": [
+    "https://www.namecheap.com/affiliates/"
+   ]
+  }
+ },
+ {
+  "id": "namesilo",
+  "name": "NameSilo",
+  "category": "Domain registrars",
+  "official_url": "https://www.namesilo.com/",
+  "description": "Low-cost registrar with free WHOIS privacy, a free API and bulk discounts.",
+  "free_tier": "no",
+  "pricing_model": "Per-domain yearly fees",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://www.namesilo.com/support/v2/articles/general-terms/affiliate-program-terms-and-conditions",
+  "affiliate_terms": "10% commission on a new customer's first order (registrations and transfers); 1-year referral window; 60-day hold; paid as account funds or PayPal (per vendor terms and blog)",
+  "url_status": "ok_browser_fetch",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.namesilo.com/",
+   "https://www.namesilo.com/blog/en/business-guides/affiliate-marketing-how-to-monetize-your-website-effectively",
+   "https://www.namesilo.com/support/v2/articles/general-terms/affiliate-program-terms-and-conditions"
+  ],
+  "field_sources": {
+   "model": [
+    "https://www.namesilo.com/",
+    "https://www.namesilo.com/support/v2/articles/general-terms/affiliate-program-terms-and-conditions"
+   ],
+   "aff": [
+    "https://www.namesilo.com/blog/en/business-guides/affiliate-marketing-how-to-monetize-your-website-effectively"
+   ]
+  }
+ },
+ {
+  "id": "porkbun",
+  "name": "Porkbun",
+  "category": "Domain registrars",
+  "official_url": "https://porkbun.com/",
+  "description": "Registrar known for low first-year and renewal prices, with free WHOIS privacy.",
+  "free_tier": "no",
+  "pricing_model": "Per-domain yearly fees",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "discontinued",
+  "affiliate_url": "https://porkbun.com/affiliate",
+  "affiliate_terms": "The affiliate program has been discontinued (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://porkbun.com/",
+   "https://porkbun.com/affiliate",
+   "https://porkbun.com/products/domains"
+  ],
+  "field_sources": {
+   "model": [
+    "https://porkbun.com/",
+    "https://porkbun.com/affiliate",
+    "https://porkbun.com/products/domains"
+   ],
+   "aff": [
+    "https://porkbun.com/affiliate"
+   ]
+  }
+ },
+ {
+  "id": "spaceship",
+  "name": "Spaceship",
+  "category": "Domain registrars",
+  "official_url": "https://www.spaceship.com/",
+  "description": "Newer registrar offering domains, hosting and Spacemail business email.",
+  "free_tier": "no",
+  "pricing_model": "Per-domain yearly fees",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://www.spaceship.com/affiliate-program/",
+  "affiliate_terms": "From 25% on domain registrations/transfers and from 50% on hosting and email, new customers; Impact; 30-day cookie; $10 minimum payout (per vendor page)",
+  "url_status": "ok_browser_fetch",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.spaceship.com/",
+   "https://www.spaceship.com/affiliate-program/"
+  ],
+  "field_sources": {
+   "model": [
+    "https://www.spaceship.com/",
+    "https://www.spaceship.com/affiliate-program/"
+   ],
+   "aff": [
+    "https://www.spaceship.com/affiliate-program/"
+   ],
+   "cookie": [
+    "https://www.spaceship.com/affiliate-program/"
+   ]
+  }
+ },
+ {
+  "id": "bouncer",
+  "name": "Bouncer",
+  "category": "List verification & warm-up",
+  "official_url": "https://www.usebouncer.com/",
+  "description": "Email verification with list cleaning, an API and deliverability tools.",
+  "free_tier": "trial_only",
+  "pricing_model": "Pay-as-you-go credits (free credits to start)",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://www.usebouncer.com/bouncer-agency-partner-program/",
+  "affiliate_terms": "Referral: 40% revenue share on every purchase, or 30% plus 10% discount for your customers; monthly payouts via PartnerStack (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.usebouncer.com/",
+   "https://www.usebouncer.com/bouncer-agency-partner-program/",
+   "https://www.usebouncer.com/pricing/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://www.usebouncer.com/"
+   ],
+   "model": [
+    "https://www.usebouncer.com/",
+    "https://www.usebouncer.com/bouncer-agency-partner-program/",
+    "https://www.usebouncer.com/pricing/"
+   ],
+   "aff": [
+    "https://www.usebouncer.com/bouncer-agency-partner-program/"
+   ]
+  }
+ },
+ {
+  "id": "hunter",
+  "name": "Hunter Email Verifier",
+  "category": "List verification & warm-up",
+  "official_url": "https://hunter.io/email-verifier",
+  "description": "Email finder and verifier; the verifier labels an address valid, accept-all or invalid. Free plan available.",
+  "free_tier": "yes",
+  "pricing_model": "Free plan; monthly or yearly subscriptions",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://hunter.io/affiliate-program",
+  "affiliate_terms": "30% recurring commission for every referred user (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://hunter.io/email-verifier",
+   "https://hunter.io/affiliate-program",
+   "https://hunter.io/pricing"
+  ],
+  "field_sources": {
+   "free": [
+    "https://hunter.io/email-verifier"
+   ],
+   "model": [
+    "https://hunter.io/affiliate-program",
+    "https://hunter.io/email-verifier",
+    "https://hunter.io/pricing"
+   ],
+   "aff": [
+    "https://hunter.io/affiliate-program"
+   ]
+  }
+ },
+ {
+  "id": "kickbox",
+  "name": "Kickbox",
+  "category": "List verification & warm-up",
+  "official_url": "https://kickbox.com/",
+  "description": "Email verification API and list cleaning, billed by credits.",
+  "free_tier": "trial_only",
+  "pricing_model": "Pay-as-you-go credits (first 100 verifications free)",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://kickbox.com/partner-referral-program/",
+  "affiliate_terms": "Referral partners earn at least 20% on each referred sale (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://kickbox.com/",
+   "https://kickbox.com/partner-referral-program/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://kickbox.com/",
+    "https://kickbox.com/partner-referral-program/"
+   ],
+   "model": [
+    "https://kickbox.com/",
+    "https://kickbox.com/partner-referral-program/"
+   ],
+   "aff": [
+    "https://kickbox.com/partner-referral-program/"
+   ]
+  }
+ },
+ {
+  "id": "mailreach",
+  "name": "MailReach",
+  "category": "List verification & warm-up",
+  "official_url": "https://www.mailreach.co/",
+  "description": "Email warm-up and spam testing service for cold-email senders.",
+  "free_tier": "unknown",
+  "pricing_model": "Paid warm-up subscriptions; free one-off spam test",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://www.mailreach.co/affiliate-program",
+  "affiliate_terms": "20% recurring commission every month the customer stays active; paid Net 30 via FirstPromoter (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.mailreach.co/",
+   "https://www.mailreach.co/affiliate-program"
+  ],
+  "field_sources": {
+   "model": [
+    "https://www.mailreach.co/"
+   ],
+   "aff": [
+    "https://www.mailreach.co/affiliate-program"
+   ]
+  }
+ },
+ {
+  "id": "neverbounce",
+  "name": "NeverBounce",
+  "category": "List verification & warm-up",
+  "official_url": "https://www.neverbounce.com/",
+  "description": "Email verification and list cleaning with an API and many integrations.",
+  "free_tier": "yes",
+  "pricing_model": "Free credits to start; pay-as-you-go credits or monthly plan",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok_browser_fetch",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.neverbounce.com/",
+   "https://www.neverbounce.com/pricing"
+  ],
+  "field_sources": {
+   "free": [
+    "https://www.neverbounce.com/"
+   ],
+   "model": [
+    "https://www.neverbounce.com/pricing"
+   ]
+  }
+ },
+ {
+  "id": "warmy",
+  "name": "Warmy",
+  "category": "List verification & warm-up",
+  "official_url": "https://www.warmy.io/",
+  "description": "Automated mailbox warm-up and deliverability monitoring for cold-email and marketing senders.",
+  "free_tier": "trial_only",
+  "pricing_model": "Free trial; paid subscriptions",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://www.warmy.io/affiliate-program",
+  "affiliate_terms": "Tiered recurring commission starting at 25% and rising to 35% (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.warmy.io/",
+   "https://www.warmy.io/affiliate-program",
+   "https://www.warmy.io/affiliate-program/",
+   "https://www.warmy.io/partners/",
+   "https://www.warmy.io/pricing",
+   "https://www.warmy.io/pricing/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://www.warmy.io/",
+    "https://www.warmy.io/affiliate-program",
+    "https://www.warmy.io/affiliate-program/",
+    "https://www.warmy.io/partners/",
+    "https://www.warmy.io/pricing",
+    "https://www.warmy.io/pricing/"
+   ],
+   "model": [
+    "https://www.warmy.io/",
+    "https://www.warmy.io/affiliate-program",
+    "https://www.warmy.io/affiliate-program/",
+    "https://www.warmy.io/partners/",
+    "https://www.warmy.io/pricing",
+    "https://www.warmy.io/pricing/"
+   ],
+   "aff": [
+    "https://www.warmy.io/affiliate-program",
+    "https://www.warmy.io/affiliate-program/"
+   ]
+  }
+ },
+ {
+  "id": "zerobounce",
+  "name": "ZeroBounce",
+  "category": "List verification & warm-up",
+  "official_url": "https://www.zerobounce.net/",
+  "description": "Email list validation with a free verifier and pay-as-you-go or subscription credits.",
+  "free_tier": "yes",
+  "pricing_model": "Free monthly credits; pay-as-you-go credits or subscriptions",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://www.zerobounce.net/affiliate-program/",
+  "affiliate_terms": "Flat 18% commission on gross sales from referred customers, including subscriptions, one-time credits and annual plans; cash or credits (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.zerobounce.net/",
+   "https://www.zerobounce.net/affiliate-program",
+   "https://www.zerobounce.net/affiliate-program/",
+   "https://www.zerobounce.net/agency-partners",
+   "https://www.zerobounce.net/email-validation-pricing",
+   "https://www.zerobounce.net/pricing"
+  ],
+  "field_sources": {
+   "free": [
+    "https://www.zerobounce.net/"
+   ],
+   "model": [
+    "https://www.zerobounce.net/",
+    "https://www.zerobounce.net/affiliate-program",
+    "https://www.zerobounce.net/affiliate-program/",
+    "https://www.zerobounce.net/agency-partners",
+    "https://www.zerobounce.net/email-validation-pricing",
+    "https://www.zerobounce.net/pricing"
+   ],
+   "aff": [
+    "https://www.zerobounce.net/affiliate-program",
+    "https://www.zerobounce.net/affiliate-program/"
+   ]
+  }
+ },
+ {
+  "id": "route53",
+  "name": "Amazon Route 53",
+  "category": "Managed DNS",
+  "official_url": "https://aws.amazon.com/route53/",
+  "description": "AWS's managed authoritative DNS, billed per hosted zone and per query, with routing policies.",
+  "free_tier": "no",
+  "pricing_model": "Pay as you go (per hosted zone and per query)",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://aws.amazon.com/route53/",
+   "https://aws.amazon.com/route53/pricing/"
+  ],
+  "field_sources": {
+   "model": [
+    "https://aws.amazon.com/route53/pricing/"
+   ]
+  }
+ },
+ {
+  "id": "bunny-dns",
+  "name": "Bunny DNS",
+  "category": "Managed DNS",
+  "official_url": "https://bunny.net/dns/",
+  "description": "Managed DNS from the bunny.net CDN, with scriptable records.",
+  "free_tier": "yes",
+  "pricing_model": "Free DNS zones and queries (bunny.net $1 minimum account fee applies); paid add-ons",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://bunny.net/affiliate/",
+  "affiliate_terms": "Up to $125 cash or $200 in Bunny credits per new customer, based on what they spend in their first 12 months; cash via Tremendous from $10 (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://bunny.net/dns/",
+   "https://bunny.net/affiliate/",
+   "https://bunny.net/pricing/dns/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://bunny.net/pricing/dns/"
+   ],
+   "model": [
+    "https://bunny.net/pricing/dns/"
+   ],
+   "aff": [
+    "https://bunny.net/affiliate/"
+   ]
+  }
+ },
+ {
+  "id": "cloudflare-dns",
+  "name": "Cloudflare DNS",
+  "category": "Managed DNS",
+  "official_url": "https://www.cloudflare.com/application-services/products/dns/",
+  "description": "Authoritative DNS hosting on Cloudflare's network, included in its free plan.",
+  "free_tier": "yes",
+  "pricing_model": "Free plan; paid plans per domain",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.cloudflare.com/application-services/products/dns/",
+   "https://www.cloudflare.com/plans/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://www.cloudflare.com/plans/"
+   ],
+   "model": [
+    "https://www.cloudflare.com/plans/"
+   ]
+  }
+ },
+ {
+  "id": "cloudns",
+  "name": "ClouDNS",
+  "category": "Managed DNS",
+  "official_url": "https://www.cloudns.net/",
+  "description": "DNS hosting with a free plan and paid premium and DDoS-protected options.",
+  "free_tier": "yes",
+  "pricing_model": "Free plan; paid monthly/yearly premium plans",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://www.cloudns.net/affiliate/",
+  "affiliate_terms": "Lifetime revenue share on referred customers' purchases; rate not shown on the page checked (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.cloudns.net/",
+   "https://www.cloudns.net/affiliate-program/",
+   "https://www.cloudns.net/affiliate/",
+   "https://www.cloudns.net/ddos-protected-plans/",
+   "https://www.cloudns.net/premium/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://www.cloudns.net/",
+    "https://www.cloudns.net/affiliate-program/",
+    "https://www.cloudns.net/ddos-protected-plans/",
+    "https://www.cloudns.net/premium/"
+   ],
+   "model": [
+    "https://www.cloudns.net/",
+    "https://www.cloudns.net/affiliate-program/",
+    "https://www.cloudns.net/ddos-protected-plans/",
+    "https://www.cloudns.net/premium/"
+   ],
+   "aff": [
+    "https://www.cloudns.net/affiliate/"
+   ]
+  }
+ },
+ {
+  "id": "desec",
+  "name": "deSEC",
+  "category": "Managed DNS",
+  "official_url": "https://desec.io/",
+  "description": "Free managed DNS hosting with DNSSEC and a REST API.",
+  "free_tier": "yes",
+  "pricing_model": "Free (donation-funded)",
+  "open_source": "yes",
+  "repo_url": "https://github.com/desec-io/desec-stack",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://desec.io/",
+   "https://github.com/desec-io/desec-stack"
+  ],
+  "field_sources": {
+   "free": [
+    "https://desec.io/",
+    "https://github.com/desec-io/desec-stack"
+   ],
+   "oss": [
+    "https://github.com/desec-io/desec-stack"
+   ]
+  }
+ },
+ {
+  "id": "dnsimple",
+  "name": "DNSimple",
+  "category": "Managed DNS",
+  "official_url": "https://dnsimple.com/",
+  "description": "Developer-friendly DNS hosting and domain management with a strong API.",
+  "free_tier": "trial_only",
+  "pricing_model": "Free trial; monthly or yearly subscriptions",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "discontinued",
+  "affiliate_url": "https://dnsimple.com/referrals",
+  "affiliate_terms": "Referral program is being discontinued (per vendor page); it only gave subscription credit",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://dnsimple.com/",
+   "https://dnsimple.com/pricing",
+   "https://dnsimple.com/referrals"
+  ],
+  "field_sources": {
+   "free": [
+    "https://dnsimple.com/",
+    "https://dnsimple.com/pricing"
+   ],
+   "model": [
+    "https://dnsimple.com/pricing"
+   ],
+   "aff": [
+    "https://dnsimple.com/referrals"
+   ]
+  }
+ },
+ {
+  "id": "he-dns",
+  "name": "Hurricane Electric Free DNS",
+  "category": "Managed DNS",
+  "official_url": "https://dns.he.net/",
+  "description": "Hurricane Electric's free DNS hosting service.",
+  "free_tier": "yes",
+  "pricing_model": "Free",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://dns.he.net/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://dns.he.net/"
+   ]
+  }
+ },
+ {
+  "id": "mailbox-org",
+  "name": "mailbox.org",
+  "category": "Privacy-focused email",
+  "official_url": "https://mailbox.org/en/",
+  "description": "Paid email, calendar and office suite with a focus on data protection.",
+  "free_tier": "no",
+  "pricing_model": "Paid monthly plans (trial available)",
+  "open_source": "unknown",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://mailbox.org/en/",
+   "https://mailbox.org/en/prices",
+   "https://mailbox.org/en/prices/"
+  ],
+  "field_sources": {
+   "model": [
+    "https://mailbox.org/en/",
+    "https://mailbox.org/en/prices",
+    "https://mailbox.org/en/prices/"
+   ]
+  }
+ },
+ {
+  "id": "mailfence",
+  "name": "Mailfence",
+  "category": "Privacy-focused email",
+  "official_url": "https://mailfence.com/",
+  "description": "Belgian secure email suite with OpenPGP encryption, calendar and documents.",
+  "free_tier": "yes",
+  "pricing_model": "Free plan; paid subscriptions",
+  "open_source": "unknown",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://blog.mailfence.com/affiliate-program/",
+  "affiliate_terms": "Affiliate program exists (apply by email to affiliate@mailfence.com); commission rate not published on the pages checked",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://mailfence.com/",
+   "https://blog.mailfence.com/affiliate-program/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://mailfence.com/"
+   ],
+   "model": [
+    "https://mailfence.com/"
+   ],
+   "aff": [
+    "https://blog.mailfence.com/affiliate-program/"
+   ]
+  }
+ },
+ {
+  "id": "posteo",
+  "name": "Posteo",
+  "category": "Privacy-focused email",
+  "official_url": "https://posteo.de/en",
+  "description": "Low-cost, ad-free email provider that lets users sign up and pay anonymously.",
+  "free_tier": "no",
+  "pricing_model": "Paid monthly",
+  "open_source": "unknown",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://posteo.de/en",
+   "https://posteo.de/en/site/prices"
+  ],
+  "field_sources": {
+   "model": [
+    "https://posteo.de/en",
+    "https://posteo.de/en/site/prices"
+   ]
+  }
+ },
+ {
+  "id": "proton-mail",
+  "name": "Proton Mail",
+  "category": "Privacy-focused email",
+  "official_url": "https://proton.me/mail",
+  "description": "End-to-end encrypted email based in Switzerland, part of the Proton suite.",
+  "free_tier": "yes",
+  "pricing_model": "Free plan; monthly or multi-year subscriptions",
+  "open_source": "yes",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://proton.me/partners/affiliates",
+  "affiliate_terms": "Proton Mail: 30% on new paid subscriptions and 30% on renewals; brand-name PPC bidding not allowed (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://proton.me/mail",
+   "https://proton.me/business/mail/pricing",
+   "https://proton.me/mail/pricing",
+   "https://proton.me/mailhomepricingcta",
+   "https://proton.me/partners",
+   "https://proton.me/partners/affiliates",
+   "https://proton.me/pricing"
+  ],
+  "field_sources": {
+   "free": [
+    "https://proton.me/mail/pricing",
+    "https://proton.me/mailhomepricingcta"
+   ],
+   "model": [
+    "https://proton.me/business/mail/pricing",
+    "https://proton.me/mail",
+    "https://proton.me/mail/pricing",
+    "https://proton.me/mailhomepricingcta",
+    "https://proton.me/partners",
+    "https://proton.me/partners/affiliates",
+    "https://proton.me/pricing"
+   ],
+   "oss": [
+    "https://proton.me/mail",
+    "https://proton.me/mail/pricing",
+    "https://proton.me/mailhomepricingcta"
+   ],
+   "aff": [
+    "https://proton.me/partners/affiliates"
+   ]
+  }
+ },
+ {
+  "id": "startmail",
+  "name": "StartMail",
+  "category": "Privacy-focused email",
+  "official_url": "https://www.startmail.com/",
+  "description": "Private email service from the founders of the Startpage search engine, with servers in the Netherlands.",
+  "free_tier": "trial_only",
+  "pricing_model": "Free trial; yearly or monthly subscriptions",
+  "open_source": "unknown",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://www.startmail.com/affiliate",
+  "affiliate_terms": "100% commission on qualified transactions (net sales value) for the first year, incl. yearly subscriptions and add-ons (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.startmail.com/",
+   "https://www.startmail.com/affiliate",
+   "https://www.startmail.com/pricing"
+  ],
+  "field_sources": {
+   "free": [
+    "https://www.startmail.com/",
+    "https://www.startmail.com/affiliate",
+    "https://www.startmail.com/pricing"
+   ],
+   "model": [
+    "https://www.startmail.com/",
+    "https://www.startmail.com/affiliate",
+    "https://www.startmail.com/pricing"
+   ],
+   "aff": [
+    "https://www.startmail.com/affiliate"
+   ]
+  }
+ },
+ {
+  "id": "tuta",
+  "name": "Tuta Mail",
+  "category": "Privacy-focused email",
+  "official_url": "https://tuta.com/",
+  "description": "Encrypted email and calendar service (formerly Tutanota) with its own encryption design.",
+  "free_tier": "yes",
+  "pricing_model": "Free plan; monthly or yearly subscriptions",
+  "open_source": "yes",
+  "repo_url": "",
+  "affiliate_program": "referral-credit",
+  "affiliate_url": "https://tuta.com/blog/refer-a-friend",
+  "affiliate_terms": "Refer-a-friend only: credit worth 25% of a referral's first-month payments, usable on your own invoices; never paid out as cash (per vendor blog)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://tuta.com/",
+   "https://tuta.com/blog/refer-a-friend",
+   "https://tuta.com/pricing"
+  ],
+  "field_sources": {
+   "free": [
+    "https://tuta.com/"
+   ],
+   "model": [
+    "https://tuta.com/",
+    "https://tuta.com/blog/refer-a-friend",
+    "https://tuta.com/pricing"
+   ],
+   "oss": [
+    "https://tuta.com/",
+    "https://tuta.com/pricing"
+   ],
+   "aff": [
+    "https://tuta.com/blog/refer-a-friend"
+   ]
+  }
+ },
+ {
+  "id": "dmarcian",
+  "name": "dmarcian",
+  "category": "SPF, DKIM & DMARC",
+  "official_url": "https://dmarcian.com/",
+  "description": "Hosted DMARC report processing with deployment guidance and a free personal plan.",
+  "free_tier": "yes",
+  "pricing_model": "Free personal plan; paid subscriptions",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "partner-only",
+  "affiliate_url": "https://dmarcian.com/become-a-partner/",
+  "affiliate_terms": "Partner program for MSPs/resellers; no public affiliate commission found",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://dmarcian.com/",
+   "https://dmarcian.com/become-a-partner/",
+   "https://dmarcian.com/find-a-partner/",
+   "https://dmarcian.com/pricing/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://dmarcian.com/pricing/"
+   ],
+   "model": [
+    "https://dmarcian.com/pricing/"
+   ],
+   "aff": [
+    "https://dmarcian.com/",
+    "https://dmarcian.com/become-a-partner/",
+    "https://dmarcian.com/find-a-partner/",
+    "https://dmarcian.com/pricing/"
+   ]
+  }
+ },
+ {
+  "id": "easydmarc",
+  "name": "EasyDMARC",
+  "category": "SPF, DKIM & DMARC",
+  "official_url": "https://easydmarc.com/",
+  "description": "Hosted DMARC monitoring with SPF/DKIM tools, record generators and managed SPF.",
+  "free_tier": "trial_only",
+  "pricing_model": "Free trial; monthly or annual subscriptions",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://easydmarc.com/solutions/dmarc-referral-program",
+  "affiliate_terms": "15% revenue share for the first 12 months per paying customer; headline 'up to $2,000 per customer' (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://easydmarc.com/",
+   "https://easydmarc.com/pricing",
+   "https://easydmarc.com/pricing/businesses",
+   "https://easydmarc.com/solutions/dmarc-referral-program"
+  ],
+  "field_sources": {
+   "free": [
+    "https://easydmarc.com/",
+    "https://easydmarc.com/pricing",
+    "https://easydmarc.com/pricing/businesses",
+    "https://easydmarc.com/solutions/dmarc-referral-program"
+   ],
+   "model": [
+    "https://easydmarc.com/pricing",
+    "https://easydmarc.com/pricing/businesses"
+   ],
+   "aff": [
+    "https://easydmarc.com/solutions/dmarc-referral-program"
+   ]
+  }
+ },
+ {
+  "id": "mxtoolbox",
+  "name": "MxToolbox",
+  "category": "SPF, DKIM & DMARC",
+  "official_url": "https://mxtoolbox.com/",
+  "description": "Free lookups for MX, SPF, DKIM, DMARC and blocklists, with paid monitoring and delivery tools.",
+  "free_tier": "yes",
+  "pricing_model": "Free lookups and free account; paid monitoring subscriptions",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://mxtoolbox.com/",
+   "https://mxtoolbox.com/c/products/pricing"
+  ],
+  "field_sources": {
+   "free": [
+    "https://mxtoolbox.com/c/products/pricing"
+   ],
+   "model": [
+    "https://mxtoolbox.com/c/products/pricing"
+   ]
+  }
+ },
+ {
+  "id": "parsedmarc",
+  "name": "parsedmarc",
+  "category": "SPF, DKIM & DMARC",
+  "official_url": "https://github.com/domainaware/parsedmarc",
+  "description": "Open-source Python tool that parses DMARC aggregate and forensic reports into Elasticsearch/OpenSearch or Splunk dashboards.",
+  "free_tier": "yes",
+  "pricing_model": "Free, self-hosted",
+  "open_source": "yes",
+  "repo_url": "https://github.com/domainaware/parsedmarc",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://github.com/domainaware/parsedmarc"
+  ],
+  "field_sources": {
+   "free": [
+    "https://github.com/domainaware/parsedmarc"
+   ],
+   "oss": [
+    "https://github.com/domainaware/parsedmarc"
+   ]
+  }
+ },
+ {
+  "id": "postmark-dmarc",
+  "name": "Postmark DMARC Digests",
+  "category": "SPF, DKIM & DMARC",
+  "official_url": "https://dmarc.postmarkapp.com/",
+  "description": "Free weekly DMARC digest emails from Postmark, with a paid monitoring tier for more detail.",
+  "free_tier": "yes",
+  "pricing_model": "Free weekly digests; paid per-domain monthly plan (14-day trial)",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://dmarc.postmarkapp.com/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://dmarc.postmarkapp.com/"
+   ],
+   "model": [
+    "https://dmarc.postmarkapp.com/"
+   ]
+  }
+ },
+ {
+  "id": "amazon-ses",
+  "name": "Amazon SES",
+  "category": "Transactional email APIs",
+  "official_url": "https://aws.amazon.com/ses/",
+  "description": "AWS's pay-as-you-go email sending service for transactional and bulk mail.",
+  "free_tier": "unknown",
+  "pricing_model": "Pay as you go (per email)",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://aws.amazon.com/ses/",
+   "https://aws.amazon.com/ses/pricing/"
+  ],
+  "field_sources": {
+   "model": [
+    "https://aws.amazon.com/ses/",
+    "https://aws.amazon.com/ses/pricing/"
+   ]
+  }
+ },
+ {
+  "id": "brevo",
+  "name": "Brevo",
+  "category": "Transactional email APIs",
+  "official_url": "https://www.brevo.com/",
+  "description": "Email marketing platform that also sends transactional email over SMTP and an API.",
+  "free_tier": "yes",
+  "pricing_model": "Free plan; monthly plans",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://www.brevo.com/affiliates/",
+  "affiliate_terms": "Fixed commission per new referred client; 90-day cookie; tracked and paid monthly via PartnerStack (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.brevo.com/",
+   "https://www.brevo.com/affiliates/",
+   "https://www.brevo.com/pricing/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://www.brevo.com/pricing/"
+   ],
+   "model": [
+    "https://www.brevo.com/",
+    "https://www.brevo.com/affiliates/",
+    "https://www.brevo.com/pricing/"
+   ],
+   "aff": [
+    "https://www.brevo.com/affiliates/"
+   ],
+   "cookie": [
+    "https://www.brevo.com/affiliates/"
+   ]
+  }
+ },
+ {
+  "id": "mailersend",
+  "name": "MailerSend",
+  "category": "Transactional email APIs",
+  "official_url": "https://www.mailersend.com/",
+  "description": "Transactional email API and SMTP relay with a free plan.",
+  "free_tier": "yes",
+  "pricing_model": "Free plan; monthly plans by volume",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://www.mailersend.com/affiliate-program",
+  "affiliate_terms": "20% recurring commission for up to 12 months on paid plans; 90-day cookie; monthly PayPal payouts (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.mailersend.com/",
+   "https://www.mailersend.com/affiliate-program",
+   "https://www.mailersend.com/affiliate/program",
+   "https://www.mailersend.com/help/plans-features-and-limits",
+   "https://www.mailersend.com/pricing"
+  ],
+  "field_sources": {
+   "free": [
+    "https://www.mailersend.com/",
+    "https://www.mailersend.com/pricing"
+   ],
+   "model": [
+    "https://www.mailersend.com/",
+    "https://www.mailersend.com/affiliate-program",
+    "https://www.mailersend.com/affiliate/program",
+    "https://www.mailersend.com/help/plans-features-and-limits",
+    "https://www.mailersend.com/pricing"
+   ],
+   "aff": [
+    "https://www.mailersend.com/affiliate-program",
+    "https://www.mailersend.com/affiliate/program"
+   ],
+   "cookie": [
+    "https://www.mailersend.com/affiliate-program",
+    "https://www.mailersend.com/affiliate/program"
+   ]
+  }
+ },
+ {
+  "id": "mailgun",
+  "name": "Mailgun",
+  "category": "Transactional email APIs",
+  "official_url": "https://www.mailgun.com/",
+  "description": "Email sending API and SMTP service with a small daily free allowance.",
+  "free_tier": "yes",
+  "pricing_model": "Free plan; monthly plans by volume",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.mailgun.com/",
+   "https://www.mailgun.com/pricing/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://www.mailgun.com/"
+   ],
+   "model": [
+    "https://www.mailgun.com/pricing/"
+   ]
+  }
+ },
+ {
+  "id": "postmark",
+  "name": "Postmark",
+  "category": "Transactional email APIs",
+  "official_url": "https://postmarkapp.com/",
+  "description": "Transactional email API and SMTP service with a small free developer tier.",
+  "free_tier": "yes",
+  "pricing_model": "Free developer tier (100 emails/month); monthly plans by volume",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://postmarkapp.com/lp/referral-partner-program",
+  "affiliate_terms": "20% recurring commission for 12 months incl. add-ons and upgrades; 60-day cookie; PayPal payout at $100 balance (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://postmarkapp.com/",
+   "https://postmarkapp.com/lp/referral-partner-program",
+   "https://postmarkapp.com/pricing"
+  ],
+  "field_sources": {
+   "free": [
+    "https://postmarkapp.com/pricing"
+   ],
+   "model": [
+    "https://postmarkapp.com/pricing"
+   ],
+   "aff": [
+    "https://postmarkapp.com/lp/referral-partner-program"
+   ],
+   "cookie": [
+    "https://postmarkapp.com/lp/referral-partner-program"
+   ]
+  }
+ },
+ {
+  "id": "resend",
+  "name": "Resend",
+  "category": "Transactional email APIs",
+  "official_url": "https://resend.com/",
+  "description": "Developer-focused email sending API with a free plan and volume-based paid plans.",
+  "free_tier": "yes",
+  "pricing_model": "Free plan; monthly plans by volume",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://resend.com/",
+   "https://resend.com/pricing"
+  ],
+  "field_sources": {
+   "free": [
+    "https://resend.com/pricing"
+   ],
+   "model": [
+    "https://resend.com/pricing"
+   ]
+  }
+ },
+ {
+  "id": "smtp2go",
+  "name": "SMTP2GO",
+  "category": "Transactional email APIs",
+  "official_url": "https://www.smtp2go.com/",
+  "description": "SMTP relay and email API with delivery reports, aimed at businesses and resellers.",
+  "free_tier": "yes",
+  "pricing_model": "Free plan; monthly plans by volume",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://www.smtp2go.com/partners/",
+  "affiliate_terms": "Recurring 20% commission on payments in a referral's first 12 months; 90-day cookie (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://www.smtp2go.com/",
+   "https://www.smtp2go.com/partners/",
+   "https://www.smtp2go.com/pricing/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://www.smtp2go.com/pricing/"
+   ],
+   "model": [
+    "https://www.smtp2go.com/",
+    "https://www.smtp2go.com/partners/",
+    "https://www.smtp2go.com/pricing/"
+   ],
+   "aff": [
+    "https://www.smtp2go.com/partners/"
+   ],
+   "cookie": [
+    "https://www.smtp2go.com/partners/"
+   ]
+  }
+ },
+ {
+  "id": "sendgrid",
+  "name": "Twilio SendGrid",
+  "category": "Transactional email APIs",
+  "official_url": "https://sendgrid.com/",
+  "description": "Twilio's email API and SMTP service.",
+  "free_tier": "trial_only",
+  "pricing_model": "Free trial; tiered plans with discounts as volume grows",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://sendgrid.com/",
+   "https://sendgrid.com/en-us/pricing",
+   "https://www.twilio.com/en-us/partners/become-a-partner"
+  ],
+  "field_sources": {
+   "free": [
+    "https://sendgrid.com/",
+    "https://sendgrid.com/en-us/pricing",
+    "https://www.twilio.com/en-us/partners/become-a-partner"
+   ],
+   "model": [
+    "https://sendgrid.com/",
+    "https://sendgrid.com/en-us/pricing",
+    "https://www.twilio.com/en-us/partners/become-a-partner"
+   ]
+  }
+ },
+ {
+  "id": "betterstack",
+  "name": "Better Stack Uptime",
+  "category": "Uptime & DNS monitoring",
+  "official_url": "https://betterstack.com/uptime",
+  "description": "Uptime monitoring and status pages with a free plan, part of Better Stack.",
+  "free_tier": "yes",
+  "pricing_model": "Free plan; pay-as-you-go and monthly plans",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://betterstack.com/affiliates",
+  "affiliate_terms": "25% of net revenue from each referred customer for the first year; payout after 60-day money-back window, minimum $100 balance (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://betterstack.com/uptime",
+   "https://betterstack.com/affiliates",
+   "https://betterstack.com/pricing"
+  ],
+  "field_sources": {
+   "free": [
+    "https://betterstack.com/uptime"
+   ],
+   "model": [
+    "https://betterstack.com/affiliates",
+    "https://betterstack.com/pricing"
+   ],
+   "aff": [
+    "https://betterstack.com/affiliates"
+   ]
+  }
+ },
+ {
+  "id": "hetrixtools",
+  "name": "HetrixTools",
+  "category": "Uptime & DNS monitoring",
+  "official_url": "https://hetrixtools.com/",
+  "description": "Uptime and IP/domain blacklist monitoring with a free plan.",
+  "free_tier": "yes",
+  "pricing_model": "Free plan; monthly plans",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://hetrixtools.com/affiliate/program-overview/",
+  "affiliate_terms": "10% recurring commission on every payment referrals make, plus extra free monitors (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://hetrixtools.com/",
+   "https://hetrixtools.com/affiliate/program-overview/",
+   "https://hetrixtools.com/pricing/blacklist-monitor/",
+   "https://hetrixtools.com/pricing/uptime-monitor/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://hetrixtools.com/",
+    "https://hetrixtools.com/affiliate/program-overview/",
+    "https://hetrixtools.com/pricing/blacklist-monitor/",
+    "https://hetrixtools.com/pricing/uptime-monitor/"
+   ],
+   "model": [
+    "https://hetrixtools.com/",
+    "https://hetrixtools.com/affiliate/program-overview/",
+    "https://hetrixtools.com/pricing/blacklist-monitor/",
+    "https://hetrixtools.com/pricing/uptime-monitor/"
+   ],
+   "aff": [
+    "https://hetrixtools.com/affiliate/program-overview/"
+   ]
+  }
+ },
+ {
+  "id": "uptime-kuma",
+  "name": "Uptime Kuma",
+  "category": "Uptime & DNS monitoring",
+  "official_url": "https://github.com/louislam/uptime-kuma",
+  "description": "Open-source, self-hosted uptime monitoring tool.",
+  "free_tier": "yes",
+  "pricing_model": "Free, self-hosted",
+  "open_source": "yes",
+  "repo_url": "https://github.com/louislam/uptime-kuma",
+  "affiliate_program": "none_found",
+  "affiliate_url": "",
+  "affiliate_terms": "",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://github.com/louislam/uptime-kuma"
+  ],
+  "field_sources": {
+   "free": [
+    "https://github.com/louislam/uptime-kuma"
+   ],
+   "oss": [
+    "https://github.com/louislam/uptime-kuma"
+   ]
+  }
+ },
+ {
+  "id": "uptimerobot",
+  "name": "UptimeRobot",
+  "category": "Uptime & DNS monitoring",
+  "official_url": "https://uptimerobot.com/",
+  "description": "Website, SSL, port and cron-job uptime monitoring with a free plan.",
+  "free_tier": "yes",
+  "pricing_model": "Free plan; monthly or yearly plans",
+  "open_source": "not_stated",
+  "repo_url": "",
+  "affiliate_program": "yes",
+  "affiliate_url": "https://uptimerobot.com/affiliate/",
+  "affiliate_terms": "20% of every full-price payment from referred customers for as long as they stay subscribed (per vendor page)",
+  "url_status": "ok",
+  "date_verified": "2026-11-29",
+  "source_urls": [
+   "https://uptimerobot.com/",
+   "https://uptimerobot.com/affiliate/",
+   "https://uptimerobot.com/pricing/",
+   "https://uptimerobot.com/referral/"
+  ],
+  "field_sources": {
+   "free": [
+    "https://uptimerobot.com/referral/"
+   ],
+   "model": [
+    "https://uptimerobot.com/",
+    "https://uptimerobot.com/affiliate/",
+    "https://uptimerobot.com/pricing/"
+   ],
+   "aff": [
+    "https://uptimerobot.com/affiliate/"
+   ]
+  }
+ }
+]

@@ -1,0 +1,10 @@
+---
+import Base from "../../layouts/Base.astro";
+import { guides } from "../../lib/guides";
+---
+<Base title="Email & DNS guides | RecordHelm" description="Plain-English guides to SPF, DKIM, DMARC, DNS hosting, forwarding, registrars and deliverability, each with a dated tool table.">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Guides</span></nav>
+  <h1>Guides</h1>
+  <p class="lede">Each guide explains the job first, then shows the tools from the dataset that do it.</p>
+  <ul class="guide-list">{guides.map((g) => <li><a href={`/guides/${g.slug}/`}><strong>{g.h1}</strong><span>{g.description}</span></a></li>)}</ul>
+</Base>

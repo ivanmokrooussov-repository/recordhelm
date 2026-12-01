@@ -1,0 +1,11 @@
+---
+import Base from "../layouts/Base.astro";
+import Directory from "../components/Directory.astro";
+import { tools } from "../lib/tools";
+---
+<Base title="Email & DNS tools directory: filter by category, free plan, open source | RecordHelm" description={`Filter ${tools.length} email and DNS tools by category, free plan and open-source status. Facts copied from vendor pages, dated.`} wide>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Directory</span></nav>
+  <h1>The directory</h1>
+  <p class="lede">Every tool in the dataset, alphabetical. Filter by what you need; the facts and their sources are on each tool's page.</p>
+  <Directory />
+</Base>

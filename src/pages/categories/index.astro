@@ -1,0 +1,12 @@
+---
+import Base from "../../layouts/Base.astro";
+import { categories } from "../../lib/categories";
+import { toolsInCategory } from "../../lib/tools";
+---
+<Base title="Categories | RecordHelm" description="Email and DNS tools grouped by the job they do: DMARC, testing, sending, hosting, DNS, registrars, verification and monitoring.">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Categories</span></nav>
+  <h1>Categories</h1>
+  <ul class="cat-grid">
+    {categories.map((c) => <li><a href={`/categories/${c.slug}/`}><span class="glyph">{c.icon}</span><strong>{c.name}</strong><span>{c.summary}</span><em>{toolsInCategory(c.name).length} tools →</em></a></li>)}
+  </ul>
+</Base>

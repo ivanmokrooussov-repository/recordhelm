@@ -1,0 +1,33 @@
+---
+import Visit from "./Visit.astro";
+import { categoryByName } from "../lib/categories";
+import { FREE_LABEL, OSS_LABEL } from "../lib/format";
+import type { Tool } from "../lib/types";
+interface Props { list: Tool[]; showCategory?: boolean; caption?: string }
+const { list, showCategory = false, caption } = Astro.props;
+---
+<div class="table-scroll">
+<table class="tools">
+  {caption && <caption>{caption}</caption>}
+  <thead><tr>
+    <th scope="col">Tool</th>
+    {showCategory && <th scope="col">Category</th>}
+    <th scope="col">Free?</th>
+    <th scope="col">Pricing model</th>
+    <th scope="col">Open source</th>
+    <th scope="col"><span class="sr">Link</span></th>
+  </tr></thead>
+  <tbody>
+    {list.map((t) => (
+      <tr>
+        <th scope="row"><a class="tname" href={`/tools/${t.id}/`}>{t.name}</a><span class="tdesc">{t.description}</span></th>
+        {showCategory && <td><a class="pill cat" href={`/categories/${categoryByName(t.category)?.slug}/`}>{t.category}</a></td>}
+        <td><span class={`pill free-${t.free_tier}`}>{FREE_LABEL[t.free_tier]}</span></td>
+        <td class="model">{t.pricing_model === "unknown" ? "Unknown" : t.pricing_model}</td>
+        <td>{OSS_LABEL[t.open_source]}</td>
+        <td><Visit tool={t} /></td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+</div>

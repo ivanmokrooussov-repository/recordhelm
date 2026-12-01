@@ -1,0 +1,51 @@
+---
+import Base from "../layouts/Base.astro";
+import { categories } from "../lib/categories";
+import { guides } from "../lib/guides";
+import { tools, toolsInCategory } from "../lib/tools";
+import { siteName, siteUrl, tagline } from "../config";
+const free = tools.filter((t) => t.free_tier === "yes").length;
+const oss = tools.filter((t) => t.open_source === "yes").length;
+const featured = ["how-to-set-up-spf-dkim-dmarc", "best-free-managed-dns", "free-email-forwarding-custom-domain", "dmarc-report-tools-compared", "transactional-email-apis-compared", "registrar-vs-dns-host-vs-email-host"].map((s) => guides.find((g) => g.slug === s)!);
+---
+<Base title={`${siteName}: email & DNS tools directory, checked against vendor pages`} description={`${tools.length} email deliverability, DMARC, DNS hosting, registrar and email hosting tools. Free plans, pricing models and open-source status copied from each vendor's own page, with dates.`}
+  jsonLd={{ "@context": "https://schema.org", "@type": "WebSite", name: siteName, url: siteUrl }}>
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow"><code>dig +short yourdomain TXT</code></p>
+      <h1>Get your email and DNS right, with tools that were actually checked.</h1>
+      <p class="lede">{tagline}. {tools.length} tools across {categories.length} categories, from free DMARC checkers to managed DNS and domain registrars. Every fact links to the page it came from.</p>
+      <div class="cta-row"><a class="btn" href="/directory/">Browse the directory</a><a class="btn ghost" href="/guides/how-to-set-up-spf-dkim-dmarc/">Set up SPF, DKIM &amp; DMARC</a></div>
+    </div>
+    <div class="hero-panel" aria-hidden="true">
+      <div class="term">
+        <div class="term-bar"><i></i><i></i><i></i><span>zone: yourdomain.com</span></div>
+        <pre><span class="k">@</span>        MX   10 mx.mailhost.example.
+<span class="k">@</span>        TXT  "v=spf1 include:_spf.example ~all"
+<span class="k">s1._domainkey</span> CNAME s1.dkim.example.
+<span class="k">_dmarc</span>   TXT  "v=DMARC1; p=quarantine; rua=…"
+<span class="ok">✓ SPF  ✓ DKIM  ✓ DMARC</span></pre>
+      </div>
+    </div>
+  </section>
+  <ul class="stats">
+    <li><b>{tools.length}</b> tools</li><li><b>{free}</b> with a free plan</li><li><b>{oss}</b> open source</li><li><b>0</b> paid placements</li>
+  </ul>
+  <section class="block">
+    <h2>Browse by job</h2>
+    <ul class="cat-grid">
+      {categories.map((c) => <li><a href={`/categories/${c.slug}/`}><span class="glyph">{c.icon}</span><strong>{c.name}</strong><span>{c.summary}</span><em>{toolsInCategory(c.name).length} tools →</em></a></li>)}
+    </ul>
+  </section>
+  <section class="block">
+    <h2>Guides</h2>
+    <ul class="guide-list">
+      {featured.map((g) => <li><a href={`/guides/${g.slug}/`}><strong>{g.h1}</strong><span>{g.description}</span></a></li>)}
+    </ul>
+    <p><a href="/guides/">All {guides.length} guides →</a></p>
+  </section>
+  <section class="block note">
+    <h2>How this directory works</h2>
+    <p>We fetch each vendor's own homepage, pricing page and partner page, and keep a fact only when the words are on the page. Anything we could not confirm says <em>Unknown</em>. The order is alphabetical and nobody pays to be listed. <a href="/methodology/">Read the methodology</a>.</p>
+  </section>
+</Base>

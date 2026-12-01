@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://recordhelm.pages.dev/sitemap-index.xml
