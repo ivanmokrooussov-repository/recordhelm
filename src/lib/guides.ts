@@ -1,11 +1,19 @@
+import { citationGuides } from "./citations";
 import { tools, toolsInCategory, requireTool } from "./tools";
 import type { Tool } from "./types";
 
 export interface Section { h: string; p?: string[]; ol?: string[]; ul?: string[]; code?: string }
+export interface CompareCell { label: string; href?: string }
 export interface Guide {
   slug: string; title: string; h1: string; description: string; lede: string;
   sections: Section[]; tableTitle: string; toolIds?: string[]; categories?: string[]; filter?: (t: Tool) => boolean;
   related: string[];
+  /** Short answer shown above the body on citation pages. */
+  verdict?: string;
+  /** When the official pages for a citation table were read. */
+  readOn?: string;
+  compare?: { columns: string[]; rows: (string | CompareCell)[][] };
+  sources?: { label: string; href: string }[];
 }
 
 export const guides: Guide[] = [
@@ -98,7 +106,7 @@ export const guides: Guide[] = [
     ],
     tableTitle: "Forwarding and low-cost custom-domain email",
     toolIds: ["cloudflare-email-routing", "improvmx", "forward-email", "purelymail", "migadu", "zoho-mail"],
-    related: ["custom-domain-email-hosting-compared", "how-to-set-up-spf-dkim-dmarc", "registrar-vs-dns-host-vs-email-host"],
+    related: ["cloudflare-email-routing-vs-improvmx", "custom-domain-email-hosting-compared", "how-to-set-up-spf-dkim-dmarc"],
   },
   {
     slug: "custom-domain-email-hosting-compared",
@@ -144,7 +152,7 @@ export const guides: Guide[] = [
     ],
     tableTitle: "DMARC and authentication tools in the dataset",
     categories: ["SPF, DKIM & DMARC"],
-    related: ["how-to-set-up-spf-dkim-dmarc", "email-deliverability-test-tools", "dns-propagation-checkers"],
+    related: ["best-free-dmarc-checker", "alternatives-to-mxtoolbox-dmarc", "how-to-set-up-spf-dkim-dmarc"],
   },
   {
     slug: "transactional-email-apis-compared",
@@ -280,6 +288,7 @@ export const guides: Guide[] = [
     categories: ["Uptime & DNS monitoring"],
     related: ["best-free-managed-dns", "domain-registrars-compared", "custom-domain-email-hosting-compared"],
   },
+  ...citationGuides,
 ];
 
 export function guideTools(g: Guide): Tool[] {
@@ -293,5 +302,9 @@ export const guideBySlug = (s: string) => guides.find((g) => g.slug === s);
 for (const g of guides) {
   for (const r of g.related) if (!guideBySlug(r)) throw new Error(`Guide ${g.slug} links to unknown guide ${r}`);
   if (guideTools(g).length === 0) throw new Error(`Guide ${g.slug} has no tools`);
+  if (g.compare) {
+    if (!g.verdict) throw new Error(`Guide ${g.slug} has a comparison without a verdict`);
+    if (g.compare.rows.some((row) => row.length !== g.compare!.columns.length)) throw new Error(`Guide ${g.slug} has a ragged comparison table`);
+  }
 }
 void tools;

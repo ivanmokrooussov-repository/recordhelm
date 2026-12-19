@@ -1,0 +1,29 @@
+---
+interface Cell { label: string; href?: string }
+interface Props { columns: string[]; rows: (string | Cell)[][]; caption: string }
+const { columns, rows, caption } = Astro.props;
+const labelOf = (cell: string | Cell) => (typeof cell === "string" ? cell : cell.label);
+const hrefOf = (cell: string | Cell) => (typeof cell === "string" ? "" : cell.href ?? "");
+---
+<div class="table-scroll">
+  <table class="tools">
+    <caption>{caption}</caption>
+    <thead>
+      <tr>{columns.map((column) => <th scope="col">{column}</th>)}</tr>
+    </thead>
+    <tbody>
+      {rows.map((row) => (
+        <tr>
+          {row.map((cell, i) => {
+            const href = hrefOf(cell);
+            const text = labelOf(cell);
+            const link = href ? (
+              <a href={href} rel={href.startsWith("http") ? "noopener nofollow" : undefined} target={href.startsWith("http") ? "_blank" : undefined}>{text}</a>
+            ) : text;
+            return i === 0 ? <th scope="row">{link}</th> : <td>{link}</td>;
+          })}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>

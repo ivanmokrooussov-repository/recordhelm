@@ -14,6 +14,34 @@ export const siteUrl = "https://recordhelm.pages.dev";
 export const contactUrl = "https://mokrooussov.gumroad.com";
 
 /**
+ * Other sites in this family. Not affiliate links.
+ * The wording is taken from each site's live homepage title or description,
+ * read on December 19, 2026. RecordHelm does not link to itself here.
+ */
+export const familySites: { href: string; label: string }[] = [
+  { href: "https://helmhub.pages.dev", label: "Helm Hub, free tools, directories and guides in one place" },
+  { href: "https://datahelm.pages.dev", label: "DataHelm, free data tools in the browser and a directory of scraping, proxy, and pipeline products" },
+  { href: "https://utilityhelm.pages.dev", label: "UtilityHelm, free tools that run in the browser" },
+  { href: "https://statushelm.pages.dev", label: "StatusHelm, free website-health checks and a directory of uptime, status-page, and hosting services" },
+  { href: "https://indexhelm.pages.dev", label: "IndexHelm, a directory of open-source and commercial AI software" },
+  { href: "https://privateasync.pages.dev", label: "PrivateAsync, a privacy-first directory of software for teams" },
+  { href: "https://ai-model-review-hub.pages.dev", label: "AI Model & Tool Review Hub, practical AI model comparisons" },
+];
+
+export const helmHubUrl = "https://helmhub.pages.dev";
+
+/**
+ * Identity links that already appear on this site.
+ * The live homepage and About page do not link a social account, a GitHub
+ * profile, or a directory listing for RecordHelm. The publisher page below
+ * is the contact link already used on About. Do not add a profile that is
+ * not linked from this repo or from the live site.
+ */
+export const sameAsLinks = [contactUrl] as const;
+
+export const alternateNames = ["Record Helm", "recordhelm.pages.dev", "RecordHelm email and DNS tools"] as const;
+
+/**
  * Tracking URLs (placeholders). Empty for now: every visit link goes to the vendor's
  * official URL. Example:
  *   postmark: "https://example.com/your-tracking-link",
