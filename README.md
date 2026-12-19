@@ -1,6 +1,6 @@
 # RecordHelm
 
-RecordHelm is a static directory of 60 email and DNS tools, grouped into categories, plus how-to guides (SPF, DKIM, DMARC and similar). After you build it, the site is a folder of plain files. There is no server to run, no accounts, and no tracking script.
+RecordHelm is a static directory of 60 email and DNS tools, grouped into categories, plus how-to guides (SPF, DKIM, DMARC and similar). After you build it, the site is a folder of plain files. There is no server to run and no accounts. The site loads Cloudflare Web Analytics, which sets no cookies and does not track you across sites.
 
 The facts live in one file: `src/data/tools.json`. The pages are generated from that file. If a fact was not found, the file says `unknown` and the site says unknown. It does not guess.
 
@@ -95,7 +95,7 @@ The site is live at [https://recordhelm.pages.dev](https://recordhelm.pages.dev)
 3. In the Cloudflare dashboard, open the Pages project `recordhelm`.
 4. Upload the **contents** of the `dist` folder (Direct Upload).
 5. Leave environment variables empty. The site does not use any.
-6. Do not turn on Cloudflare Web Analytics, and do not paste a tracking snippet. The site has no tracking scripts and no cookies.
+6. Cloudflare Web Analytics is already in the site layout. Leave that snippet in place. It sets no cookies and does not track visitors across sites. Do not add a second analytics snippet.
 
 There is no build command and no output-directory setting on Cloudflare’s side when you use Direct Upload. The output directory matters only on your computer: it is `dist`.
 
