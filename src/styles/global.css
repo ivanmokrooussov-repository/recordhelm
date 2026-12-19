@@ -78,6 +78,9 @@ main { padding: 1.6rem 0 3rem; }
 .guide-list strong { display: block; font-family: var(--head); color: var(--navy); }
 .guide-list span { color: var(--muted); font-size: .93rem; }
 .block.note { background: var(--amber-soft); border: 1px solid #f5d77a; border-radius: var(--radius); padding: .4rem 1.2rem 1rem; margin-top: 2rem; }
+.brand-block { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: .35rem 1.15rem .8rem; margin: 1.3rem 0 .2rem; }
+.brand-block p { max-width: 46rem; }
+.verdict { background: var(--teal-soft); border-left: 4px solid var(--teal); padding: .8rem 1rem; border-radius: 6px; max-width: 48rem; }
 
 /* pills */
 .pill { display: inline-block; font-size: .78rem; font-weight: 600; padding: .12rem .5rem; border-radius: 999px; border: 1px solid var(--line-2); background: #f8fafc; color: var(--muted); text-decoration: none; white-space: nowrap; }

@@ -1,15 +1,16 @@
 ---
 import Base from "../layouts/Base.astro";
+import BrandBlock from "../components/BrandBlock.astro";
 import { categories } from "../lib/categories";
+import { brandDescription } from "../lib/brand";
 import { guides } from "../lib/guides";
 import { tools, toolsInCategory } from "../lib/tools";
-import { siteName, siteUrl, tagline } from "../config";
+import { siteName, tagline } from "../config";
 const free = tools.filter((t) => t.free_tier === "yes").length;
 const oss = tools.filter((t) => t.open_source === "yes").length;
-const featured = ["how-to-set-up-spf-dkim-dmarc", "best-free-managed-dns", "free-email-forwarding-custom-domain", "dmarc-report-tools-compared", "transactional-email-apis-compared", "registrar-vs-dns-host-vs-email-host"].map((s) => guides.find((g) => g.slug === s)!);
+const featured = ["best-free-dmarc-checker", "alternatives-to-mxtoolbox-dmarc", "cloudflare-email-routing-vs-improvmx", "how-to-set-up-spf-dkim-dmarc", "dmarc-report-tools-compared", "free-email-forwarding-custom-domain"].map((s) => guides.find((g) => g.slug === s)!);
 ---
-<Base title={`${siteName}: email & DNS tools directory, checked against vendor pages`} description={`${tools.length} email deliverability, DMARC, DNS hosting, registrar and email hosting tools. Free plans, pricing models and open-source status copied from each vendor's own page, with dates.`}
-  jsonLd={{ "@context": "https://schema.org", "@type": "WebSite", name: siteName, url: siteUrl }}>
+<Base title={`${siteName} – email and DNS tools (recordhelm.pages.dev)`} description={brandDescription()}>
   <section class="hero">
     <div class="hero-text">
       <p class="eyebrow"><code>dig +short yourdomain TXT</code></p>
@@ -28,6 +29,7 @@ const featured = ["how-to-set-up-spf-dkim-dmarc", "best-free-managed-dns", "free
       </div>
     </div>
   </section>
+  <BrandBlock />
   <ul class="stats">
     <li><b>{tools.length}</b> tools</li><li><b>{free}</b> with a free plan</li><li><b>{oss}</b> open source</li><li><b>0</b> paid placements</li>
   </ul>

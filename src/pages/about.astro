@@ -1,16 +1,23 @@
 ---
 import Base from "../layouts/Base.astro";
+import BrandBlock from "../components/BrandBlock.astro";
 import { categories } from "../lib/categories";
 import { tools } from "../lib/tools";
-import { contactUrl, siteName } from "../config";
+import { brandDescription } from "../lib/brand";
+import { contactUrl, familySites, siteName } from "../config";
 const dates = [...new Set(tools.map((t) => t.date_verified))].sort();
 ---
-<Base title="About | RecordHelm" description="RecordHelm is an independent directory of email and DNS tools. It is not run by the tools it lists.">
+<Base title={`About ${siteName} – email and DNS tools (recordhelm.pages.dev)`} description={brandDescription()}>
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>About</span></nav>
   <h1>About {siteName}</h1>
-  <p class="lede">{siteName} is an independent directory of email and DNS tools for small businesses, freelancers and side projects: the people who set up a domain once and then have to make email work.</p>
+  <BrandBlock />
+  <p class="lede">{siteName} is an independent directory of email and DNS tools for small businesses, freelancers and side projects: the people who set up a domain once and then have to make email work. It is not run by the tools it lists.</p>
   <p>It lists {tools.length} tools in {categories.length} categories. Each row records what the vendor's own pages showed when checked ({dates.join(", ")}), including when a fact could not be found.</p>
-  <p>Tables are alphabetical. No vendor pays to be listed or to move up. If affiliate links are added later, they will be labelled and will not change order or facts.</p>
+  <p>Tables in the directory are alphabetical. No vendor pays to be listed or to move up. A visit link labelled affiliate may earn a commission. It does not change the order or the facts. Current links are on the <a href="/affiliate-disclosure/">affiliate disclosure</a> page.</p>
+  <h2>Other sites in this family</h2>
+  <ul class="links">
+    {familySites.map((site) => <li><a href={site.href} rel="noopener" target="_blank">{site.label}</a>.</li>)}
+  </ul>
   <h2>Corrections</h2>
   <p>If a fact is out of date, send a note with the vendor page that shows the current fact through <a href={contactUrl} rel="noopener" target="_blank">our publisher page</a>. We re-check the page before changing anything.</p>
   <ul class="links"><li><a href="/methodology/">Methodology</a></li><li><a href="/affiliate-disclosure/">Affiliate disclosure</a></li><li><a href="/privacy/">Privacy</a></li></ul>

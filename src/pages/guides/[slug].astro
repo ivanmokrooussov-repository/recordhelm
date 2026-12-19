@@ -1,20 +1,43 @@
 ---
 import Base from "../../layouts/Base.astro";
+import CompareTable from "../../components/CompareTable.astro";
 import ToolTable from "../../components/ToolTable.astro";
+import { siteName, siteUrl, affiliateDisclosure } from "../../config";
+import { tableChecked } from "../../lib/citations";
 import { guides, guideTools, guideBySlug } from "../../lib/guides";
 import { anyAffiliate } from "../../lib/links";
-import { affiliateDisclosure } from "../../config";
 export function getStaticPaths() { return guides.map((g) => ({ params: { slug: g.slug }, props: { g } })); }
 const { g } = Astro.props;
 const list = guideTools(g);
 const dates = [...new Set(list.map((t) => t.date_verified))].sort();
+const article = g.compare
+  ? {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: g.h1,
+      description: g.verdict ?? g.description,
+      datePublished: "2026-12-19",
+      dateModified: "2026-12-19",
+      author: { "@type": "Organization", name: siteName, url: `${siteUrl}/` },
+      publisher: { "@type": "Organization", name: siteName, url: `${siteUrl}/` },
+    }
+  : { "@context": "https://schema.org", "@type": "Article", headline: g.h1, description: g.description, dateModified: dates[dates.length - 1] };
 ---
-<Base title={g.title} description={g.description} jsonLd={{ "@context": "https://schema.org", "@type": "Article", headline: g.h1, description: g.description, dateModified: dates[dates.length - 1] }}>
+<Base title={g.title} description={g.description} jsonLd={article}>
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / <span>{g.h1}</span></nav>
   <article class="guide">
     <h1>{g.h1}</h1>
+    {g.verdict && <p class="verdict">{g.verdict}</p>}
+    {g.readOn && <p class="small">{g.readOn}</p>}
     <p class="lede">{g.lede}</p>
-    <aside class="toc"><strong>On this page</strong><ol>{g.sections.map((s, i) => <li><a href={`#s${i}`}>{s.h}</a></li>)}<li><a href="#tools">{g.tableTitle}</a></li></ol></aside>
+    {!g.compare && <aside class="toc"><strong>On this page</strong><ol>{g.sections.map((s, i) => <li><a href={`#s${i}`}>{s.h}</a></li>)}<li><a href="#tools">{g.tableTitle}</a></li></ol></aside>}
+    {g.compare && (
+      <section id="comparison">
+        <h2>{g.tableTitle}</h2>
+        {anyAffiliate(list) && <p class="aff-note">{affiliateDisclosure}</p>}
+        <CompareTable columns={g.compare.columns} rows={g.compare.rows} caption={tableChecked} />
+      </section>
+    )}
     {g.sections.map((s, i) => (
       <section id={`s${i}`}>
         <h2>{s.h}</h2>
@@ -24,12 +47,20 @@ const dates = [...new Set(list.map((t) => t.date_verified))].sort();
         {s.ol && <ol>{s.ol.map((x) => <li>{x}</li>)}</ol>}
       </section>
     ))}
-    <section id="tools">
-      <h2>{g.tableTitle}</h2>
-      {anyAffiliate(list) && <p class="aff-note">{affiliateDisclosure}</p>}
-      <p class="small">Alphabetical. Checked {dates.join(", ")} against each vendor's own pages. Open a tool for its sources.</p>
-      <ToolTable list={list} showCategory={(g.categories?.length ?? 0) !== 1 || (g.toolIds?.length ?? 0) > 0} />
-    </section>
+    {!g.compare && (
+      <section id="tools">
+        <h2>{g.tableTitle}</h2>
+        {anyAffiliate(list) && <p class="aff-note">{affiliateDisclosure}</p>}
+        <p class="small">Alphabetical. Checked {dates.join(", ")} against each vendor's own pages. Open a tool for its sources.</p>
+        <ToolTable list={list} showCategory={(g.categories?.length ?? 0) !== 1 || (g.toolIds?.length ?? 0) > 0} />
+      </section>
+    )}
+    {g.sources && g.sources.length > 0 && (
+      <section>
+        <h2>Pages read</h2>
+        <ul class="links">{g.sources.map((source) => <li><a href={source.href} rel="noopener nofollow" target="_blank">{source.label}</a></li>)}</ul>
+      </section>
+    )}
     <section class="block"><h2>Related guides</h2><ul class="links">{g.related.map((r) => <li><a href={`/guides/${r}/`}>{guideBySlug(r)!.h1}</a></li>)}</ul></section>
     <p class="small">This guide is general information, not professional advice. Check your providers' own documentation for the exact records to add.</p>
   </article>
