@@ -9,7 +9,7 @@ export const siteName = "RecordHelm";
 export const tagline = "Email & DNS tools, checked against the vendor's own pages";
 
 /** Keep this in sync with `site` in astro.config.mjs. No trailing slash. */
-export const siteUrl = "https://recordhelm.pages.dev";
+export const siteUrl = "https://record.helmhubtools.com";
 
 export const contactUrl = "https://mokrooussov.gumroad.com";
 
@@ -19,16 +19,16 @@ export const contactUrl = "https://mokrooussov.gumroad.com";
  * read on December 19, 2026. RecordHelm does not link to itself here.
  */
 export const familySites: { href: string; label: string }[] = [
-  { href: "https://helmhub.pages.dev", label: "Helm Hub, free tools, directories and guides in one place" },
-  { href: "https://datahelm.pages.dev", label: "DataHelm, free data tools in the browser and a directory of scraping, proxy, and pipeline products" },
-  { href: "https://utilityhelm.pages.dev", label: "UtilityHelm, free tools that run in the browser" },
-  { href: "https://statushelm.pages.dev", label: "StatusHelm, free website-health checks and a directory of uptime, status-page, and hosting services" },
-  { href: "https://indexhelm.pages.dev", label: "IndexHelm, a directory of open-source and commercial AI software" },
-  { href: "https://privateasync.pages.dev", label: "PrivateAsync, a privacy-first directory of software for teams" },
-  { href: "https://ai-model-review-hub.pages.dev", label: "AI Model & Tool Review Hub, practical AI model comparisons" },
+  { href: "https://helmhubtools.com", label: "Helm Hub, free tools, directories and guides in one place" },
+  { href: "https://data.helmhubtools.com", label: "DataHelm, free data tools in the browser and a directory of scraping, proxy, and pipeline products" },
+  { href: "https://utility.helmhubtools.com", label: "UtilityHelm, free tools that run in the browser" },
+  { href: "https://status.helmhubtools.com", label: "StatusHelm, free website-health checks and a directory of uptime, status-page, and hosting services" },
+  { href: "https://index.helmhubtools.com", label: "IndexHelm, a directory of open-source and commercial AI software" },
+  { href: "https://async.helmhubtools.com", label: "PrivateAsync, a privacy-first directory of software for teams" },
+  { href: "https://ai.helmhubtools.com", label: "AI Model & Tool Review Hub, practical AI model comparisons" },
 ];
 
-export const helmHubUrl = "https://helmhub.pages.dev";
+export const helmHubUrl = "https://helmhubtools.com";
 
 /**
  * Identity links that already appear on this site.
@@ -39,7 +39,7 @@ export const helmHubUrl = "https://helmhub.pages.dev";
  */
 export const sameAsLinks = [contactUrl] as const;
 
-export const alternateNames = ["Record Helm", "recordhelm.pages.dev", "RecordHelm email and DNS tools"] as const;
+export const alternateNames = ["Record Helm", "record.helmhubtools.com", "RecordHelm email and DNS tools"] as const;
 
 /**
  * Tracking URLs (placeholders). Empty for now: every visit link goes to the vendor's

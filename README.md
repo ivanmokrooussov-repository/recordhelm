@@ -4,7 +4,7 @@ RecordHelm is a static directory of 60 email and DNS tools, grouped into categor
 
 The facts live in one file: `src/data/tools.json`. The pages are generated from that file. If a fact was not found, the file says `unknown` and the site says unknown. It does not guess.
 
-The site is live at [https://recordhelm.pages.dev](https://recordhelm.pages.dev). The Cloudflare Pages project is named `recordhelm`.
+The site is live at [https://record.helmhubtools.com](https://record.helmhubtools.com). The Cloudflare Pages project is named `recordhelm`.
 
 ## Update a tool
 
@@ -88,7 +88,7 @@ npm run preview
 
 ## Cloudflare Pages
 
-The site is live at [https://recordhelm.pages.dev](https://recordhelm.pages.dev). Cloudflare Pages project `recordhelm` is deployed by **Direct Upload** of the `dist` folder. Cloudflare does not build this site from GitHub. You build on your computer and upload the result.
+The site is live at [https://record.helmhubtools.com](https://record.helmhubtools.com). Cloudflare Pages project `recordhelm` is deployed by **Direct Upload** of the `dist` folder. Cloudflare does not build this site from GitHub. You build on your computer and upload the result.
 
 1. Install Node.js 22.
 2. In this folder, run `npm install`, then `npm run build`.

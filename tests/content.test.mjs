@@ -59,7 +59,7 @@ describe("brand and family links", () => {
     assert.equal(categories, 10);
     const built = read("dist/index.html");
     assert.match(built, new RegExp(`It lists ${tools.length} tools in ${categories} categories`));
-    assert.match(built, /RecordHelm – email and DNS tools \(recordhelm\.pages\.dev\)/);
+    assert.match(built, /RecordHelm – email and DNS tools \(record\.helmhubtools\.com\)/);
     assert.equal(built.includes("Ivan"), false);
   });
 
@@ -68,13 +68,13 @@ describe("brand and family links", () => {
     const about = read("src/pages/about.astro");
     const config = read("src/config.ts");
     for (const host of [
-      "helmhub.pages.dev",
-      "datahelm.pages.dev",
-      "utilityhelm.pages.dev",
-      "statushelm.pages.dev",
-      "indexhelm.pages.dev",
-      "privateasync.pages.dev",
-      "ai-model-review-hub.pages.dev",
+      "helmhubtools.com",
+      "data.helmhubtools.com",
+      "utility.helmhubtools.com",
+      "status.helmhubtools.com",
+      "index.helmhubtools.com",
+      "async.helmhubtools.com",
+      "ai.helmhubtools.com",
     ]) {
       assert.match(config, new RegExp(host.replace(".", "\\.")));
       assert.match(footer, /familySites/);
@@ -83,13 +83,13 @@ describe("brand and family links", () => {
     assert.match(config, /AI Model & Tool Review Hub, practical AI model comparisons/);
     const home = read("dist/index.html");
     for (const host of [
-      "https://helmhub.pages.dev",
-      "https://datahelm.pages.dev",
-      "https://utilityhelm.pages.dev",
-      "https://statushelm.pages.dev",
-      "https://indexhelm.pages.dev",
-      "https://privateasync.pages.dev",
-      "https://ai-model-review-hub.pages.dev",
+      "https://helmhubtools.com",
+      "https://data.helmhubtools.com",
+      "https://utility.helmhubtools.com",
+      "https://status.helmhubtools.com",
+      "https://index.helmhubtools.com",
+      "https://async.helmhubtools.com",
+      "https://ai.helmhubtools.com",
     ]) {
       assert.ok(home.includes(host), host);
     }
@@ -110,9 +110,9 @@ describe("citation pages and JSON-LD", () => {
       assert.deepEqual(types, ["Organization", "WebSite"]);
       for (const node of nodes) {
         assert.equal(node["@context"] === undefined || graph["@context"] === "https://schema.org", true);
-        assert.ok(node.alternateName.includes("recordhelm.pages.dev"));
+        assert.ok(node.alternateName.includes("record.helmhubtools.com"));
         assert.deepEqual(node.sameAs, ["https://mokrooussov.gumroad.com"]);
-        assert.equal(node.url, "https://recordhelm.pages.dev/");
+        assert.equal(node.url, "https://record.helmhubtools.com/");
       }
       assert.equal(graph["@context"], "https://schema.org");
     }
