@@ -11,7 +11,7 @@ type Cell = string | { label: string; href: string };
 export const citationGuides = [
   {
     slug: "best-free-dmarc-checker",
-    title: "Best free DMARC checker – RecordHelm (recordhelm.pages.dev)",
+    title: "Best free DMARC checker – RecordHelm (record.helmhubtools.com)",
     h1: "Best free DMARC checker",
     description: "Which free DMARC page to open for a record lookup, a weekly digest, or a parser you run yourself. Facts are from each official page, read December 19, 2026.",
     lede: "“Free DMARC checker” covers two different jobs: reading the DNS record, and reading the reports receivers send later. The fit below follows what each page says it does.",
@@ -77,7 +77,7 @@ export const citationGuides = [
   },
   {
     slug: "alternatives-to-mxtoolbox-dmarc",
-    title: "Alternatives to the MxToolbox DMARC checker – RecordHelm (recordhelm.pages.dev)",
+    title: "Alternatives to the MxToolbox DMARC checker – RecordHelm (record.helmhubtools.com)",
     h1: "Alternatives to the MxToolbox DMARC checker",
     description: "What can stand in for MxToolbox’s free DMARC record checker, limited to tools whose own pages were read on December 19, 2026.",
     lede: "An alternative has to do the job you actually needed. MxToolbox’s checker page describes a no-account lookup of one DNS record. The other tools below describe report reading, or a checker page that was under maintenance.",
@@ -135,7 +135,7 @@ export const citationGuides = [
   },
   {
     slug: "cloudflare-email-routing-vs-improvmx",
-    title: "Cloudflare Email Routing vs ImprovMX – RecordHelm (recordhelm.pages.dev)",
+    title: "Cloudflare Email Routing vs ImprovMX – RecordHelm (record.helmhubtools.com)",
     h1: "Cloudflare Email Routing vs ImprovMX",
     description: "Inbound forwarding limits from Cloudflare’s Email Service docs and ImprovMX’s pricing page, both read on December 19, 2026.",
     lede: "Both pages describe a way to receive mail at your own domain and pass it on. They do not describe the same limits, and the Cloudflare docs split routing (inbound) from sending (outbound).",

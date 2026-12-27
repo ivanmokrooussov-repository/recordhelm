@@ -10,7 +10,7 @@ const free = tools.filter((t) => t.free_tier === "yes").length;
 const oss = tools.filter((t) => t.open_source === "yes").length;
 const featured = ["best-free-dmarc-checker", "alternatives-to-mxtoolbox-dmarc", "cloudflare-email-routing-vs-improvmx", "how-to-set-up-spf-dkim-dmarc", "dmarc-report-tools-compared", "free-email-forwarding-custom-domain"].map((s) => guides.find((g) => g.slug === s)!);
 ---
-<Base title={`${siteName} – email and DNS tools (recordhelm.pages.dev)`} description={brandDescription()}>
+<Base title={`${siteName} – email and DNS tools (record.helmhubtools.com)`} description={brandDescription()}>
   <section class="hero">
     <div class="hero-text">
       <p class="eyebrow"><code>dig +short yourdomain TXT</code></p>
